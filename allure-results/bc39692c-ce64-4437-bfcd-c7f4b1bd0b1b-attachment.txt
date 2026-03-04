@@ -1,0 +1,3 @@
+count is50
+49
+allprice: locator('//span[@class="product-discountedPrice"] | //div[@class="product-price" and not(.//span[@class="product-discountedPrice"])]')

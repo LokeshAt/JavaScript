@@ -1,0 +1,1198 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - generic [ref=e7]:
+          - link "Men" [ref=e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=e27]:
+            - link "Studio" [ref=e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=e30]: new
+      - generic [ref=e31]:
+        - generic [ref=e35]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=e37] [cursor=pointer]: Wishlist
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=e39] [cursor=pointer]: Bag
+      - textbox "Search for products, brands and more" [ref=e41]
+  - generic [ref=e45]:
+    - main [ref=e46]:
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - link "Home" [ref=e51] [cursor=pointer]:
+            - /url: /?src=bc
+            - generic [ref=e52] [cursor=pointer]: Home
+          - text: /
+        - listitem [ref=e53]:
+          - link "Clothing" [ref=e54] [cursor=pointer]:
+            - /url: /clothing?src=bc
+            - generic [ref=e55] [cursor=pointer]: Clothing
+          - text: /
+        - listitem [ref=e56]:
+          - link "Tshirts" [ref=e57] [cursor=pointer]:
+            - /url: /tshirts?src=bc
+            - generic [ref=e58] [cursor=pointer]: Tshirts
+          - text: /
+        - listitem [ref=e59]:
+          - generic [ref=e60]: Boy Tshirts
+      - generic [ref=e62]:
+        - heading "Boy Tshirts" [level=1] [ref=e63]
+        - generic [ref=e64]: "- 66840 items"
+      - generic [ref=e65]:
+        - generic [ref=e68]:
+          - generic [ref=e70]: FILTERS
+          - generic [ref=e71]:
+            - generic [ref=e72]: Brand
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - generic [ref=e77] [cursor=pointer]:
+                  - text: Arvesa
+                  - generic [ref=e78] [cursor=pointer]: (4848)
+              - listitem [ref=e80]:
+                - generic [ref=e81] [cursor=pointer]:
+                  - text: BAESD
+                  - generic [ref=e82] [cursor=pointer]: (3201)
+              - listitem [ref=e84]:
+                - generic [ref=e85] [cursor=pointer]:
+                  - text: NUSYL
+                  - generic [ref=e86] [cursor=pointer]: (2692)
+              - listitem [ref=e88]:
+                - generic [ref=e89] [cursor=pointer]:
+                  - text: Pantaloons Junior
+                  - generic [ref=e90] [cursor=pointer]: (1476)
+              - listitem [ref=e92]:
+                - generic [ref=e93] [cursor=pointer]:
+                  - text: U.S. Polo Assn. Kids
+                  - generic [ref=e94] [cursor=pointer]: (1428)
+              - listitem [ref=e96]:
+                - generic [ref=e97] [cursor=pointer]:
+                  - text: LULU & SKY
+                  - generic [ref=e98] [cursor=pointer]: (1419)
+              - listitem [ref=e100]:
+                - generic [ref=e101] [cursor=pointer]:
+                  - text: Wear Your Mind
+                  - generic [ref=e102] [cursor=pointer]: (1405)
+              - listitem [ref=e104]:
+                - generic [ref=e105] [cursor=pointer]:
+                  - text: Friskers
+                  - generic [ref=e106] [cursor=pointer]: (1361)
+            - generic [ref=e108] [cursor=pointer]: + 575 more
+          - generic [ref=e109]:
+            - generic [ref=e110]: Price
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - button [ref=e116]
+                - button [ref=e118]
+              - generic [ref=e120]: ₹0 - ₹6,600+
+          - generic [ref=e121]:
+            - generic [ref=e122]: Color
+            - list [ref=e125]:
+              - listitem [ref=e126]:
+                - generic [ref=e127] [cursor=pointer]:
+                  - text: White
+                  - generic [ref=e129] [cursor=pointer]: (10215)
+              - listitem [ref=e131]:
+                - generic [ref=e132] [cursor=pointer]:
+                  - text: Blue
+                  - generic [ref=e134] [cursor=pointer]: (9362)
+              - listitem [ref=e136]:
+                - generic [ref=e137] [cursor=pointer]:
+                  - text: Black
+                  - generic [ref=e139] [cursor=pointer]: (7034)
+              - listitem [ref=e141]:
+                - generic [ref=e142] [cursor=pointer]:
+                  - text: Yellow
+                  - generic [ref=e144] [cursor=pointer]: (6080)
+              - listitem [ref=e146]:
+                - generic [ref=e147] [cursor=pointer]:
+                  - text: Green
+                  - generic [ref=e149] [cursor=pointer]: (5288)
+              - listitem [ref=e151]:
+                - generic [ref=e152] [cursor=pointer]:
+                  - text: Red
+                  - generic [ref=e154] [cursor=pointer]: (4731)
+              - listitem [ref=e156]:
+                - generic [ref=e157] [cursor=pointer]:
+                  - text: Navy Blue
+                  - generic [ref=e159] [cursor=pointer]: (3588)
+            - generic [ref=e162] [cursor=pointer]: + 41 more
+          - generic [ref=e163]:
+            - generic [ref=e164]: Discount Range
+            - list [ref=e165]:
+              - listitem [ref=e166]:
+                - generic [ref=e167] [cursor=pointer]: 10% and above
+              - listitem [ref=e168]:
+                - generic [ref=e169] [cursor=pointer]: 20% and above
+              - listitem [ref=e170]:
+                - generic [ref=e171] [cursor=pointer]: 30% and above
+              - listitem [ref=e172]:
+                - generic [ref=e173] [cursor=pointer]: 40% and above
+              - listitem [ref=e174]:
+                - generic [ref=e175] [cursor=pointer]: 50% and above
+              - listitem [ref=e176]:
+                - generic [ref=e177] [cursor=pointer]: 60% and above
+              - listitem [ref=e178]:
+                - generic [ref=e179] [cursor=pointer]: 70% and above
+              - listitem [ref=e180]:
+                - generic [ref=e181] [cursor=pointer]: 80% and above
+              - listitem [ref=e182]:
+                - generic [ref=e183] [cursor=pointer]: 90% and above
+        - generic [ref=e185]:
+          - generic [ref=e188]:
+            - generic [ref=e192] [cursor=pointer]:
+              - text: "Sort by :"
+              - generic [ref=e193] [cursor=pointer]: Recommended
+            - list [ref=e196]:
+              - listitem [ref=e197] [cursor=pointer]:
+                - heading "Add-Ons" [level=4] [ref=e199] [cursor=pointer]
+              - listitem [ref=e201] [cursor=pointer]:
+                - heading "Age" [level=4] [ref=e203] [cursor=pointer]
+              - listitem [ref=e205] [cursor=pointer]:
+                - heading "Bundles" [level=4] [ref=e207] [cursor=pointer]
+              - listitem [ref=e209] [cursor=pointer]:
+                - heading "Character" [level=4] [ref=e211] [cursor=pointer]
+              - listitem [ref=e213] [cursor=pointer]:
+                - heading "Closure" [level=4] [ref=e215] [cursor=pointer]
+              - listitem [ref=e217] [cursor=pointer]:
+                - heading "Country of Origin" [level=4] [ref=e219] [cursor=pointer]
+              - listitem [ref=e221] [cursor=pointer]:
+                - heading "Fabric Types" [level=4] [ref=e223] [cursor=pointer]
+              - listitem [ref=e225] [cursor=pointer]:
+                - generic [ref=e227] [cursor=pointer]: + 25 more
+          - generic [ref=e229]:
+            - list [ref=e230]:
+              - listitem [ref=e231]:
+                - generic [ref=e232]:
+                  - generic [ref=e233]: "4.5"
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: "|"
+                    - text: "26"
+                - generic [ref=e237]: AD
+                - link "Jack & Jones Junior Boys Graphic Printed Round Neck Cotton T-shirt Jack & Jones Junior Boys Printed Cotton T-shirt Rs. 719Rs. 1199(40% OFF)" [ref=e238] [cursor=pointer]:
+                  - /url: tshirts/jack+%26+jones+junior/jack--jones-junior-boys-graphic-printed-round-neck-cotton-t-shirt/32440861/buy
+                  - img "Jack & Jones Junior Boys Graphic Printed Round Neck Cotton T-shirt" [ref=e244] [cursor=pointer]
+                  - generic [ref=e245] [cursor=pointer]:
+                    - heading "Jack & Jones Junior" [level=3] [ref=e246] [cursor=pointer]
+                    - heading "Boys Printed Cotton T-shirt" [level=4] [ref=e247] [cursor=pointer]
+                    - generic [ref=e248] [cursor=pointer]:
+                      - generic [ref=e249] [cursor=pointer]:
+                        - generic [ref=e250] [cursor=pointer]: Rs. 719
+                        - generic [ref=e251] [cursor=pointer]: Rs. 1199
+                      - generic [ref=e252] [cursor=pointer]: (40% OFF)
+              - listitem [ref=e253]:
+                - generic [ref=e254]:
+                  - generic [ref=e255]: "4.6"
+                  - generic [ref=e257]:
+                    - generic [ref=e258]: "|"
+                    - text: 1.5k
+                - generic [ref=e259]: AD
+                - link "Nap Chief Kids Reversible Black Harry Potter Sequinned Round Neck T-shirt Nap Chief Harry Potter Sequinned T-shirt Rs. 550Rs. 990(44% OFF)" [ref=e260] [cursor=pointer]:
+                  - /url: tshirts/nap+chief/nap-chief-kids-reversible-black-harry-potter-sequinned-round-neck-t-shirt/13980360/buy
+                  - img "Nap Chief Kids Reversible Black Harry Potter Sequinned Round Neck T-shirt" [ref=e266] [cursor=pointer]
+                  - generic [ref=e267] [cursor=pointer]:
+                    - heading "Nap Chief" [level=3] [ref=e268] [cursor=pointer]
+                    - heading "Harry Potter Sequinned T-shirt" [level=4] [ref=e269] [cursor=pointer]
+                    - generic [ref=e270] [cursor=pointer]:
+                      - generic [ref=e271] [cursor=pointer]:
+                        - generic [ref=e272] [cursor=pointer]: Rs. 550
+                        - generic [ref=e273] [cursor=pointer]: Rs. 990
+                      - generic [ref=e274] [cursor=pointer]: (44% OFF)
+              - listitem [ref=e275]:
+                - generic [ref=e276]:
+                  - generic [ref=e277]: "4.3"
+                  - generic [ref=e279]:
+                    - generic [ref=e280]: "|"
+                    - text: "48"
+                - link "Puma Ess Youth Brand Logo Printed Pure Cotton Polo Collar T-Shirt Puma Ess Boys Polo T-Shirt Rs. 729Rs. 999(27% OFF)" [ref=e281] [cursor=pointer]:
+                  - /url: tshirts/puma/puma-ess-youth-brand-logo-printed-pure-cotton-polo-collar-t-shirt/34975890/buy
+                  - img "Puma Ess Youth Brand Logo Printed Pure Cotton Polo Collar T-Shirt" [ref=e287] [cursor=pointer]
+                  - generic [ref=e288] [cursor=pointer]:
+                    - heading "Puma" [level=3] [ref=e289] [cursor=pointer]
+                    - heading "Ess Boys Polo T-Shirt" [level=4] [ref=e290] [cursor=pointer]
+                    - generic [ref=e291] [cursor=pointer]:
+                      - generic [ref=e292] [cursor=pointer]:
+                        - generic [ref=e293] [cursor=pointer]: Rs. 729
+                        - generic [ref=e294] [cursor=pointer]: Rs. 999
+                      - generic [ref=e295] [cursor=pointer]: (27% OFF)
+              - listitem [ref=e296]:
+                - generic [ref=e297]:
+                  - generic [ref=e298]: "4"
+                  - generic [ref=e300]:
+                    - generic [ref=e301]: "|"
+                    - text: "776"
+                - link "HELLCAT Boys Pack Of 5 Graphic Printed Cotton T-shirt HELLCAT Boys Pack Of 5 Cotton T-shirt Rs. 669Rs. 6495(Rs. 5826 OFF)" [ref=e302] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-5-graphic-printed-cotton-t-shirt/22204540/buy
+                  - img "HELLCAT Boys Pack Of 5 Graphic Printed Cotton T-shirt" [ref=e308] [cursor=pointer]
+                  - generic [ref=e309] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e310] [cursor=pointer]
+                    - heading "Boys Pack Of 5 Cotton T-shirt" [level=4] [ref=e311] [cursor=pointer]
+                    - generic [ref=e312] [cursor=pointer]:
+                      - generic [ref=e313] [cursor=pointer]:
+                        - generic [ref=e314] [cursor=pointer]: Rs. 669
+                        - generic [ref=e315] [cursor=pointer]: Rs. 6495
+                      - generic [ref=e316] [cursor=pointer]: (Rs. 5826 OFF)
+              - listitem [ref=e317]:
+                - generic [ref=e318]:
+                  - generic [ref=e319]: "4.7"
+                  - generic [ref=e321]:
+                    - generic [ref=e322]: "|"
+                    - text: "110"
+                - generic [ref=e323]: AD
+                - link "United Colors of Benetton Boys Pure Cotton Striped Polo Collar T-shirt United Colors of Benetton Boys Cotton Polo Collar Tshirt Rs. 688Rs. 1299(47% OFF)" [ref=e324] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-pure-cotton-striped-polo-collar-t-shirt/35076591/buy
+                  - img "United Colors of Benetton Boys Pure Cotton Striped Polo Collar T-shirt" [ref=e330] [cursor=pointer]
+                  - generic [ref=e331] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e332] [cursor=pointer]
+                    - heading "Boys Cotton Polo Collar Tshirt" [level=4] [ref=e333] [cursor=pointer]
+                    - generic [ref=e334] [cursor=pointer]:
+                      - generic [ref=e335] [cursor=pointer]:
+                        - generic [ref=e336] [cursor=pointer]: Rs. 688
+                        - generic [ref=e337] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e338] [cursor=pointer]: (47% OFF)
+              - listitem [ref=e339]:
+                - generic [ref=e340]:
+                  - generic [ref=e341]: "4.1"
+                  - generic [ref=e343]:
+                    - generic [ref=e344]: "|"
+                    - text: 2.6k
+                - link "HELLCAT Boys Pack Of 3 Printed Cotton T-shirt HELLCAT Boys Pack Of 3 Cotton T-shirt Rs. 382Rs. 3897(Rs. 3515 OFF)" [ref=e345] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-3-printed-cotton-t-shirt/22204308/buy
+                  - img "HELLCAT Boys Pack Of 3 Printed Cotton T-shirt" [ref=e351] [cursor=pointer]
+                  - generic [ref=e352] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e353] [cursor=pointer]
+                    - heading "Boys Pack Of 3 Cotton T-shirt" [level=4] [ref=e354] [cursor=pointer]
+                    - generic [ref=e355] [cursor=pointer]:
+                      - generic [ref=e356] [cursor=pointer]:
+                        - generic [ref=e357] [cursor=pointer]: Rs. 382
+                        - generic [ref=e358] [cursor=pointer]: Rs. 3897
+                      - generic [ref=e359] [cursor=pointer]: (Rs. 3515 OFF)
+              - listitem [ref=e360]:
+                - generic [ref=e361]:
+                  - generic [ref=e362]: "4.3"
+                  - generic [ref=e364]:
+                    - generic [ref=e365]: "|"
+                    - text: "32"
+                - link "ADIDAS Boys Brand Logo Detail Running T-shirt ADIDAS Boys Brand Logo Run T-shirt Rs. 727Rs. 1399(48% OFF)" [ref=e366] [cursor=pointer]:
+                  - /url: tshirts/adidas/adidas-boys-brand-logo-detail-running-t-shirt/35824920/buy
+                  - img "ADIDAS Boys Brand Logo Detail Running T-shirt" [ref=e372] [cursor=pointer]
+                  - generic [ref=e373] [cursor=pointer]:
+                    - heading "ADIDAS" [level=3] [ref=e374] [cursor=pointer]
+                    - heading "Boys Brand Logo Run T-shirt" [level=4] [ref=e375] [cursor=pointer]
+                    - generic [ref=e376] [cursor=pointer]:
+                      - generic [ref=e377] [cursor=pointer]:
+                        - generic [ref=e378] [cursor=pointer]: Rs. 727
+                        - generic [ref=e379] [cursor=pointer]: Rs. 1399
+                      - generic [ref=e380] [cursor=pointer]: (48% OFF)
+              - listitem [ref=e381]:
+                - generic [ref=e382]:
+                  - generic [ref=e383]: "4.2"
+                  - generic [ref=e385]:
+                    - generic [ref=e386]: "|"
+                    - text: "114"
+                - generic [ref=e387]: AD
+                - link "Pepe Jeans Boys Solid Polo Collar Cotton T-shirt Pepe Jeans Boys Solid T-shirt Rs. 399Rs. 999( 60 % OFF)" [ref=e388] [cursor=pointer]:
+                  - /url: tshirts/pepe+jeans/pepe-jeans-boys-solid-polo-collar-cotton-t-shirt/30777252/buy
+                  - img "Pepe Jeans Boys Solid Polo Collar Cotton T-shirt" [ref=e394] [cursor=pointer]
+                  - generic [ref=e395] [cursor=pointer]:
+                    - heading "Pepe Jeans" [level=3] [ref=e396] [cursor=pointer]
+                    - heading "Boys Solid T-shirt" [level=4] [ref=e397] [cursor=pointer]
+                    - generic [ref=e398] [cursor=pointer]:
+                      - generic [ref=e399] [cursor=pointer]:
+                        - generic [ref=e400] [cursor=pointer]: Rs. 399
+                        - generic [ref=e401] [cursor=pointer]: Rs. 999
+                      - generic [ref=e402] [cursor=pointer]: ( 60 % OFF)
+              - listitem [ref=e403]:
+                - generic [ref=e404]:
+                  - generic [ref=e405]: "4.6"
+                  - generic [ref=e407]:
+                    - generic [ref=e408]: "|"
+                    - text: "38"
+                - link "United Colors of Benetton Boys Striped Round Neck Cotton T-shirt United Colors of Benetton Boys Striped Cotton T-shirt Rs. 701Rs. 1299(46% OFF)" [ref=e409] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-striped-round-neck-cotton-t-shirt/35055663/buy
+                  - img "United Colors of Benetton Boys Striped Round Neck Cotton T-shirt" [ref=e415] [cursor=pointer]
+                  - generic [ref=e416] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e417] [cursor=pointer]
+                    - heading "Boys Striped Cotton T-shirt" [level=4] [ref=e418] [cursor=pointer]
+                    - generic [ref=e419] [cursor=pointer]:
+                      - generic [ref=e420] [cursor=pointer]:
+                        - generic [ref=e421] [cursor=pointer]: Rs. 701
+                        - generic [ref=e422] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e423] [cursor=pointer]: (46% OFF)
+              - listitem [ref=e424]:
+                - generic [ref=e425]:
+                  - generic [ref=e426]: "3.9"
+                  - generic [ref=e428]:
+                    - generic [ref=e429]: "|"
+                    - text: "772"
+                - link "HELLCAT Boys Pack Of 3 Printed Cotton T-shirt HELLCAT Boys Pack Of 3 Cotton T-shirt Rs. 382Rs. 3897(Rs. 3515 OFF)" [ref=e430] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-3-printed-cotton-t-shirt/22204298/buy
+                  - img "HELLCAT Boys Pack Of 3 Printed Cotton T-shirt" [ref=e436] [cursor=pointer]
+                  - generic [ref=e437] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e438] [cursor=pointer]
+                    - heading "Boys Pack Of 3 Cotton T-shirt" [level=4] [ref=e439] [cursor=pointer]
+                    - generic [ref=e440] [cursor=pointer]:
+                      - generic [ref=e441] [cursor=pointer]:
+                        - generic [ref=e442] [cursor=pointer]: Rs. 382
+                        - generic [ref=e443] [cursor=pointer]: Rs. 3897
+                      - generic [ref=e444] [cursor=pointer]: (Rs. 3515 OFF)
+              - listitem [ref=e445]:
+                - generic [ref=e446]: AD
+                - link "Wear Your Opinion Boys Cotton Tshirts NEW Wear Your Opinion Boys Cotton Tshirts Rs. 439Rs. 799(45% OFF)" [ref=e447] [cursor=pointer]:
+                  - /url: tshirts/wear+your+opinion/wear-your-opinion-boys--cotton-tshirts/37963891/buy
+                  - generic [ref=e449] [cursor=pointer]:
+                    - img "Wear Your Opinion Boys Cotton Tshirts" [ref=e453] [cursor=pointer]
+                    - generic [ref=e454] [cursor=pointer]: NEW
+                  - generic [ref=e455] [cursor=pointer]:
+                    - heading "Wear Your Opinion" [level=3] [ref=e456] [cursor=pointer]
+                    - heading "Boys Cotton Tshirts" [level=4] [ref=e457] [cursor=pointer]
+                    - generic [ref=e458] [cursor=pointer]:
+                      - generic [ref=e459] [cursor=pointer]:
+                        - generic [ref=e460] [cursor=pointer]: Rs. 439
+                        - generic [ref=e461] [cursor=pointer]: Rs. 799
+                      - generic [ref=e462] [cursor=pointer]: (45% OFF)
+              - listitem [ref=e463]:
+                - generic [ref=e464]:
+                  - generic [ref=e465]: "4.5"
+                  - generic [ref=e467]:
+                    - generic [ref=e468]: "|"
+                    - text: "245"
+                - link "United Colors of Benetton Boys Polo Collar T-shirt Rs. 509Rs. 999(49% OFF)" [ref=e469] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-polo-collar-t-shirt/32634897/buy
+                  - generic [ref=e474] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e475] [cursor=pointer]
+                    - heading "Boys Polo Collar T-shirt" [level=4] [ref=e476] [cursor=pointer]
+                    - generic [ref=e477] [cursor=pointer]:
+                      - generic [ref=e478] [cursor=pointer]:
+                        - generic [ref=e479] [cursor=pointer]: Rs. 509
+                        - generic [ref=e480] [cursor=pointer]: Rs. 999
+                      - generic [ref=e481] [cursor=pointer]: (49% OFF)
+              - listitem [ref=e482]:
+                - generic [ref=e483]:
+                  - generic [ref=e484]: "4"
+                  - generic [ref=e486]:
+                    - generic [ref=e487]: "|"
+                    - text: "224"
+                - link "HELLCAT Boys Pack Of 3 Cotton T-shirt Rs. 382Rs. 3897(Rs. 3515 OFF) Only Few Left!" [ref=e488] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-3-printed-cotton-t-shirt/22204280/buy
+                  - generic [ref=e493] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e494] [cursor=pointer]
+                    - heading "Boys Pack Of 3 Cotton T-shirt" [level=4] [ref=e495] [cursor=pointer]
+                    - generic [ref=e496] [cursor=pointer]:
+                      - generic [ref=e497] [cursor=pointer]:
+                        - generic [ref=e498] [cursor=pointer]: Rs. 382
+                        - generic [ref=e499] [cursor=pointer]: Rs. 3897
+                      - generic [ref=e500] [cursor=pointer]: (Rs. 3515 OFF)
+                    - generic [ref=e501] [cursor=pointer]: Only Few Left!
+              - listitem [ref=e502]:
+                - generic [ref=e503]:
+                  - generic [ref=e504]: "5"
+                  - generic [ref=e506]:
+                    - generic [ref=e507]: "|"
+                    - text: "16"
+                - generic [ref=e508]: AD
+                - link "NEW lil berry Striped Polo Collar T-shirt Rs. 585Rs. 999(41% OFF)" [ref=e509] [cursor=pointer]:
+                  - /url: tshirts/lil+berry/lil-berry-boys-cotton-striped-polo-collar-relaxed-fit-t-shirt/37403897/buy
+                  - generic [ref=e514] [cursor=pointer]: NEW
+                  - generic [ref=e515] [cursor=pointer]:
+                    - heading "lil berry" [level=3] [ref=e516] [cursor=pointer]
+                    - heading "Striped Polo Collar T-shirt" [level=4] [ref=e517] [cursor=pointer]
+                    - generic [ref=e518] [cursor=pointer]:
+                      - generic [ref=e519] [cursor=pointer]:
+                        - generic [ref=e520] [cursor=pointer]: Rs. 585
+                        - generic [ref=e521] [cursor=pointer]: Rs. 999
+                      - generic [ref=e522] [cursor=pointer]: (41% OFF)
+              - listitem [ref=e523]:
+                - link "Marks & Spencer Boys Striped Cotton T-shirt Rs. 999" [ref=e524] [cursor=pointer]:
+                  - /url: tshirts/marks+%26+spencer/marks--spencer-boys-striped-round-neck-pure-cotton-t-shirt/36982134/buy
+                  - generic [ref=e529] [cursor=pointer]:
+                    - heading "Marks & Spencer" [level=3] [ref=e530] [cursor=pointer]
+                    - heading "Boys Striped Cotton T-shirt" [level=4] [ref=e531] [cursor=pointer]
+                    - generic [ref=e533] [cursor=pointer]: Rs. 999
+              - listitem [ref=e534]:
+                - link "Fame Forever by Lifestyle Printed Cotton T-shirt Rs. 296Rs. 349(15% OFF)" [ref=e535] [cursor=pointer]:
+                  - /url: tshirts/fame+forever+by+lifestyle/fame-forever-by-lifestyle-boys-typography-round-neck-short-sleeves-cotton-t-shirt/35138677/buy
+                  - generic [ref=e540] [cursor=pointer]:
+                    - heading "Fame Forever by Lifestyle" [level=3] [ref=e541] [cursor=pointer]
+                    - heading "Printed Cotton T-shirt" [level=4] [ref=e542] [cursor=pointer]
+                    - generic [ref=e543] [cursor=pointer]:
+                      - generic [ref=e544] [cursor=pointer]:
+                        - generic [ref=e545] [cursor=pointer]: Rs. 296
+                        - generic [ref=e546] [cursor=pointer]: Rs. 349
+                      - generic [ref=e547] [cursor=pointer]: (15% OFF)
+              - listitem [ref=e548]:
+                - generic [ref=e549]: AD
+                - link "Jack & Jones Junior Boys Pure Cotton T-shirt Rs. 599Rs. 999(40% OFF)" [ref=e550] [cursor=pointer]:
+                  - /url: tshirts/jack+%26+jones+junior/jack--jones-junior-boys-typography-printed-drop-shoulder-sleeves-pure-cotton-t-shirt/36355224/buy
+                  - generic [ref=e555] [cursor=pointer]:
+                    - heading "Jack & Jones Junior" [level=3] [ref=e556] [cursor=pointer]
+                    - heading "Boys Pure Cotton T-shirt" [level=4] [ref=e557] [cursor=pointer]
+                    - generic [ref=e558] [cursor=pointer]:
+                      - generic [ref=e559] [cursor=pointer]:
+                        - generic [ref=e560] [cursor=pointer]: Rs. 599
+                        - generic [ref=e561] [cursor=pointer]: Rs. 999
+                      - generic [ref=e562] [cursor=pointer]: (40% OFF)
+              - listitem [ref=e563]:
+                - generic [ref=e564]:
+                  - generic [ref=e565]: "4.1"
+                  - generic [ref=e567]:
+                    - generic [ref=e568]: "|"
+                    - text: 8.1k
+                - link "HELLCAT Boys Pack Of 3 Cotton T-shirt Rs. 382Rs. 3897(Rs. 3515 OFF)" [ref=e569] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-3-printed-cotton-t-shirt/22204272/buy
+                  - generic [ref=e574] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e575] [cursor=pointer]
+                    - heading "Boys Pack Of 3 Cotton T-shirt" [level=4] [ref=e576] [cursor=pointer]
+                    - generic [ref=e577] [cursor=pointer]:
+                      - generic [ref=e578] [cursor=pointer]:
+                        - generic [ref=e579] [cursor=pointer]: Rs. 382
+                        - generic [ref=e580] [cursor=pointer]: Rs. 3897
+                      - generic [ref=e581] [cursor=pointer]: (Rs. 3515 OFF)
+              - listitem [ref=e582]:
+                - generic [ref=e583]:
+                  - generic [ref=e584]: "4.6"
+                  - generic [ref=e586]:
+                    - generic [ref=e587]: "|"
+                    - text: 3k
+                - link "United Colors of Benetton Boys Cotton Polo Collar Tshirt Rs. 558Rs. 1299(57% OFF)" [ref=e588] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-polo-collar-pure-cotton-t-shirt/24171296/buy
+                  - generic [ref=e593] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e594] [cursor=pointer]
+                    - heading "Boys Cotton Polo Collar Tshirt" [level=4] [ref=e595] [cursor=pointer]
+                    - generic [ref=e596] [cursor=pointer]:
+                      - generic [ref=e597] [cursor=pointer]:
+                        - generic [ref=e598] [cursor=pointer]: Rs. 558
+                        - generic [ref=e599] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e600] [cursor=pointer]: (57% OFF)
+              - listitem [ref=e601]:
+                - generic [ref=e602]: AD
+                - link "Jack & Jones Junior Boys Printed Cotton T-shirt Rs. 599Rs. 999(40% OFF)" [ref=e603] [cursor=pointer]:
+                  - /url: tshirts/jack+%26+jones+junior/jack--jones-junior-boys-typography-printed-round-neck-pure-cotton-t-shirt/36538045/buy
+                  - generic [ref=e608] [cursor=pointer]:
+                    - heading "Jack & Jones Junior" [level=3] [ref=e609] [cursor=pointer]
+                    - heading "Boys Printed Cotton T-shirt" [level=4] [ref=e610] [cursor=pointer]
+                    - generic [ref=e611] [cursor=pointer]:
+                      - generic [ref=e612] [cursor=pointer]:
+                        - generic [ref=e613] [cursor=pointer]: Rs. 599
+                        - generic [ref=e614] [cursor=pointer]: Rs. 999
+                      - generic [ref=e615] [cursor=pointer]: (40% OFF)
+              - listitem [ref=e616]:
+                - generic [ref=e617]:
+                  - generic [ref=e618]: "4.1"
+                  - generic [ref=e620]:
+                    - generic [ref=e621]: "|"
+                    - text: "294"
+                - link "HELLCAT Boys Pack Of 5 Cotton T-shirt Rs. 669Rs. 6495(Rs. 5826 OFF)" [ref=e622] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-5-graphic-printed-cotton-t-shirt/22204538/buy
+                  - generic [ref=e627] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e628] [cursor=pointer]
+                    - heading "Boys Pack Of 5 Cotton T-shirt" [level=4] [ref=e629] [cursor=pointer]
+                    - generic [ref=e630] [cursor=pointer]:
+                      - generic [ref=e631] [cursor=pointer]:
+                        - generic [ref=e632] [cursor=pointer]: Rs. 669
+                        - generic [ref=e633] [cursor=pointer]: Rs. 6495
+                      - generic [ref=e634] [cursor=pointer]: (Rs. 5826 OFF)
+              - listitem [ref=e635]:
+                - generic [ref=e636]:
+                  - generic [ref=e637]: "4.5"
+                  - generic [ref=e639]:
+                    - generic [ref=e640]: "|"
+                    - text: "287"
+                - link "Kook N Keech Teens Boys Polo Collar Applique T-shirt Rs. 151Rs. 999(85% OFF)" [ref=e641] [cursor=pointer]:
+                  - /url: tshirts/kook+n+keech+teens/kook-n-keech-teens-boys-polo-collar-pure-cotton-applique-t-shirt/32215113/buy
+                  - generic [ref=e646] [cursor=pointer]:
+                    - heading "Kook N Keech Teens" [level=3] [ref=e647] [cursor=pointer]
+                    - heading "Boys Polo Collar Applique T-shirt" [level=4] [ref=e648] [cursor=pointer]
+                    - generic [ref=e649] [cursor=pointer]:
+                      - generic [ref=e650] [cursor=pointer]:
+                        - generic [ref=e651] [cursor=pointer]: Rs. 151
+                        - generic [ref=e652] [cursor=pointer]: Rs. 999
+                      - generic [ref=e653] [cursor=pointer]: (85% OFF)
+              - listitem [ref=e654]:
+                - generic [ref=e655]: AD
+                - link "NEW Wear Your Opinion Boys Cotton Tshirts Rs. 439Rs. 799(45% OFF)" [ref=e656] [cursor=pointer]:
+                  - /url: tshirts/wear+your+opinion/wear-your-opinion-boys--cotton-tshirts/37963901/buy
+                  - generic [ref=e661] [cursor=pointer]: NEW
+                  - generic [ref=e662] [cursor=pointer]:
+                    - heading "Wear Your Opinion" [level=3] [ref=e663] [cursor=pointer]
+                    - heading "Boys Cotton Tshirts" [level=4] [ref=e664] [cursor=pointer]
+                    - generic [ref=e665] [cursor=pointer]:
+                      - generic [ref=e666] [cursor=pointer]:
+                        - generic [ref=e667] [cursor=pointer]: Rs. 439
+                        - generic [ref=e668] [cursor=pointer]: Rs. 799
+                      - generic [ref=e669] [cursor=pointer]: (45% OFF)
+              - listitem [ref=e670]:
+                - generic [ref=e671]:
+                  - generic [ref=e672]: "4.5"
+                  - generic [ref=e674]:
+                    - generic [ref=e675]: "|"
+                    - text: "31"
+                - link "United Colors of Benetton Printed Pure Cotton T-shirt Rs. 299Rs. 599(50% OFF) Only Few Left!" [ref=e676] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-typography-printed-pure-cotton-t-shirt/36388115/buy
+                  - generic [ref=e681] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e682] [cursor=pointer]
+                    - heading "Printed Pure Cotton T-shirt" [level=4] [ref=e683] [cursor=pointer]
+                    - generic [ref=e684] [cursor=pointer]:
+                      - generic [ref=e685] [cursor=pointer]:
+                        - generic [ref=e686] [cursor=pointer]: Rs. 299
+                        - generic [ref=e687] [cursor=pointer]: Rs. 599
+                      - generic [ref=e688] [cursor=pointer]: (50% OFF)
+                    - generic [ref=e689] [cursor=pointer]: Only Few Left!
+              - listitem [ref=e690]:
+                - generic [ref=e691]:
+                  - generic [ref=e692]: "4"
+                  - generic [ref=e694]:
+                    - generic [ref=e695]: "|"
+                    - text: "835"
+                - link "HELLCAT Boys Pack of 2 Cotton T-shirt Rs. 259Rs. 2598(Rs. 2339 OFF)" [ref=e696] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-2-printed-cotton-t-shirt/22203560/buy
+                  - generic [ref=e701] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e702] [cursor=pointer]
+                    - heading "Boys Pack of 2 Cotton T-shirt" [level=4] [ref=e703] [cursor=pointer]
+                    - generic [ref=e704] [cursor=pointer]:
+                      - generic [ref=e705] [cursor=pointer]:
+                        - generic [ref=e706] [cursor=pointer]: Rs. 259
+                        - generic [ref=e707] [cursor=pointer]: Rs. 2598
+                      - generic [ref=e708] [cursor=pointer]: (Rs. 2339 OFF)
+              - listitem [ref=e709]:
+                - generic [ref=e710]:
+                  - generic [ref=e711]: "4.8"
+                  - generic [ref=e713]:
+                    - generic [ref=e714]: "|"
+                    - text: "39"
+                - generic [ref=e715]: AD
+                - link "United Colors of Benetton Boys Pure Cotton T-Shirt Rs. 399Rs. 799(50% OFF)" [ref=e716] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-typography-printed-pure-cotton-t-shirt/35076627/buy
+                  - generic [ref=e721] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e722] [cursor=pointer]
+                    - heading "Boys Pure Cotton T-Shirt" [level=4] [ref=e723] [cursor=pointer]
+                    - generic [ref=e724] [cursor=pointer]:
+                      - generic [ref=e725] [cursor=pointer]:
+                        - generic [ref=e726] [cursor=pointer]: Rs. 399
+                        - generic [ref=e727] [cursor=pointer]: Rs. 799
+                      - generic [ref=e728] [cursor=pointer]: (50% OFF)
+              - listitem [ref=e729]:
+                - generic [ref=e730]:
+                  - generic [ref=e731]: "3.7"
+                  - generic [ref=e733]:
+                    - generic [ref=e734]: "|"
+                    - text: "11"
+                - link "FIONAA TRENDZ Kids Unisex Printed T-shirt Rs. 349Rs. 699(50% OFF)" [ref=e735] [cursor=pointer]:
+                  - /url: tshirts/fionaa+trendz/fionaa-trendz-kids-unisex-red-pure-cotton-tom--jerry-printed-t-shirt/36575214/buy
+                  - generic [ref=e740] [cursor=pointer]:
+                    - heading "FIONAA TRENDZ" [level=3] [ref=e741] [cursor=pointer]
+                    - heading "Kids Unisex Printed T-shirt" [level=4] [ref=e742] [cursor=pointer]
+                    - generic [ref=e743] [cursor=pointer]:
+                      - generic [ref=e744] [cursor=pointer]:
+                        - generic [ref=e745] [cursor=pointer]: Rs. 349
+                        - generic [ref=e746] [cursor=pointer]: Rs. 699
+                      - generic [ref=e747] [cursor=pointer]: (50% OFF)
+              - listitem [ref=e748]:
+                - generic [ref=e749]:
+                  - generic [ref=e750]: "4.8"
+                  - generic [ref=e752]:
+                    - generic [ref=e753]: "|"
+                    - text: "18"
+                - link "United Colors of Benetton Printed Pure Cotton T-shirt Rs. 399Rs. 799(50% OFF)" [ref=e754] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-typography-printed-pure-cotton-t-shirt/36388135/buy
+                  - generic [ref=e759] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e760] [cursor=pointer]
+                    - heading "Printed Pure Cotton T-shirt" [level=4] [ref=e761] [cursor=pointer]
+                    - generic [ref=e762] [cursor=pointer]:
+                      - generic [ref=e763] [cursor=pointer]:
+                        - generic [ref=e764] [cursor=pointer]: Rs. 399
+                        - generic [ref=e765] [cursor=pointer]: Rs. 799
+                      - generic [ref=e766] [cursor=pointer]: (50% OFF)
+              - listitem [ref=e767]:
+                - generic [ref=e768]:
+                  - generic [ref=e769]: "4.5"
+                  - generic [ref=e771]:
+                    - generic [ref=e772]: "|"
+                    - text: "24"
+                - generic [ref=e773]: AD
+                - link "My Milestones Boys Cotton T-shirt Rs. 422Rs. 575(27% OFF) Only Few Left!" [ref=e774] [cursor=pointer]:
+                  - /url: tshirts/my+milestones/my-milestones-boys-round-neck-cotton-t-shirt/22880386/buy
+                  - generic [ref=e779] [cursor=pointer]:
+                    - heading "My Milestones" [level=3] [ref=e780] [cursor=pointer]
+                    - heading "Boys Cotton T-shirt" [level=4] [ref=e781] [cursor=pointer]
+                    - generic [ref=e782] [cursor=pointer]:
+                      - generic [ref=e783] [cursor=pointer]:
+                        - generic [ref=e784] [cursor=pointer]: Rs. 422
+                        - generic [ref=e785] [cursor=pointer]: Rs. 575
+                      - generic [ref=e786] [cursor=pointer]: (27% OFF)
+                    - generic [ref=e787] [cursor=pointer]: Only Few Left!
+              - listitem [ref=e788]:
+                - generic [ref=e789]:
+                  - generic [ref=e790]: "4.7"
+                  - generic [ref=e792]:
+                    - generic [ref=e793]: "|"
+                    - text: "51"
+                - link "ADIDAS Kids Brand Logo Printed T-shirt Rs. 791Rs. 1199(34% OFF)" [ref=e794] [cursor=pointer]:
+                  - /url: tshirts/adidas/adidas-kids-brand-logo-printed-t-shirt/24172588/buy
+                  - generic [ref=e799] [cursor=pointer]:
+                    - heading "ADIDAS" [level=3] [ref=e800] [cursor=pointer]
+                    - heading "Kids Brand Logo Printed T-shirt" [level=4] [ref=e801] [cursor=pointer]
+                    - generic [ref=e802] [cursor=pointer]:
+                      - generic [ref=e803] [cursor=pointer]:
+                        - generic [ref=e804] [cursor=pointer]: Rs. 791
+                        - generic [ref=e805] [cursor=pointer]: Rs. 1199
+                      - generic [ref=e806] [cursor=pointer]: (34% OFF)
+              - listitem [ref=e807]:
+                - generic [ref=e808]:
+                  - generic [ref=e809]: "4.6"
+                  - generic [ref=e811]:
+                    - generic [ref=e812]: "|"
+                    - text: "52"
+                - link "YK X Minute Mirth Boys Printed T-shirt Rs. 209Rs. 699(70% OFF) Only Few Left!" [ref=e813] [cursor=pointer]:
+                  - /url: tshirts/yk+x+minute+mirth/yk-x-minute-mirth-boys-printed-cotton-t-shirt/35707823/buy
+                  - generic [ref=e818] [cursor=pointer]:
+                    - heading "YK X Minute Mirth" [level=3] [ref=e819] [cursor=pointer]
+                    - heading "Boys Printed T-shirt" [level=4] [ref=e820] [cursor=pointer]
+                    - generic [ref=e821] [cursor=pointer]:
+                      - generic [ref=e822] [cursor=pointer]:
+                        - generic [ref=e823] [cursor=pointer]: Rs. 209
+                        - generic [ref=e824] [cursor=pointer]: Rs. 699
+                      - generic [ref=e825] [cursor=pointer]: (70% OFF)
+                    - generic [ref=e826] [cursor=pointer]: Only Few Left!
+              - listitem [ref=e827]:
+                - generic [ref=e828]:
+                  - generic [ref=e829]: "4.4"
+                  - generic [ref=e831]:
+                    - generic [ref=e832]: "|"
+                    - text: "9"
+                - generic [ref=e833]: AD
+                - link "Jack & Jones Junior Boys Printed Cotton T-shirt Rs. 719Rs. 1199(40% OFF)" [ref=e834] [cursor=pointer]:
+                  - /url: tshirts/jack+%26+jones+junior/jack--jones-junior-boys-graphic-printed-round-neck-cotton-t-shirt/32440848/buy
+                  - generic [ref=e839] [cursor=pointer]:
+                    - heading "Jack & Jones Junior" [level=3] [ref=e840] [cursor=pointer]
+                    - heading "Boys Printed Cotton T-shirt" [level=4] [ref=e841] [cursor=pointer]
+                    - generic [ref=e842] [cursor=pointer]:
+                      - generic [ref=e843] [cursor=pointer]:
+                        - generic [ref=e844] [cursor=pointer]: Rs. 719
+                        - generic [ref=e845] [cursor=pointer]: Rs. 1199
+                      - generic [ref=e846] [cursor=pointer]: (40% OFF)
+              - listitem [ref=e847]:
+                - generic [ref=e848]:
+                  - generic [ref=e849]: "4.5"
+                  - generic [ref=e851]:
+                    - generic [ref=e852]: "|"
+                    - text: "30"
+                - link "United Colors of Benetton Boys Cotton Polo Collar Tshirt Rs. 688Rs. 1299(47% OFF)" [ref=e853] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-pure-cotton-striped-polo-collar-t-shirt/35076590/buy
+                  - generic [ref=e858] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e859] [cursor=pointer]
+                    - heading "Boys Cotton Polo Collar Tshirt" [level=4] [ref=e860] [cursor=pointer]
+                    - generic [ref=e861] [cursor=pointer]:
+                      - generic [ref=e862] [cursor=pointer]:
+                        - generic [ref=e863] [cursor=pointer]: Rs. 688
+                        - generic [ref=e864] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e865] [cursor=pointer]: (47% OFF)
+              - listitem [ref=e866]:
+                - generic [ref=e867]:
+                  - generic [ref=e868]: "4.1"
+                  - generic [ref=e870]:
+                    - generic [ref=e871]: "|"
+                    - text: "694"
+                - link "HELLCAT Boys Pack Of 3 Cotton T-shirt Rs. 382Rs. 3897(Rs. 3515 OFF)" [ref=e872] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-3-printed-cotton-t-shirt/22204278/buy
+                  - generic [ref=e877] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e878] [cursor=pointer]
+                    - heading "Boys Pack Of 3 Cotton T-shirt" [level=4] [ref=e879] [cursor=pointer]
+                    - generic [ref=e880] [cursor=pointer]:
+                      - generic [ref=e881] [cursor=pointer]:
+                        - generic [ref=e882] [cursor=pointer]: Rs. 382
+                        - generic [ref=e883] [cursor=pointer]: Rs. 3897
+                      - generic [ref=e884] [cursor=pointer]: (Rs. 3515 OFF)
+              - listitem [ref=e885]:
+                - generic [ref=e886]:
+                  - generic [ref=e887]: "5"
+                  - generic [ref=e889]:
+                    - generic [ref=e890]: "|"
+                    - text: "16"
+                - generic [ref=e891]: AD
+                - link "NEW lil berry Boys Striped T-shirt Rs. 585Rs. 999(41% OFF)" [ref=e892] [cursor=pointer]:
+                  - /url: tshirts/lil+berry/lil-berry-boys-striped-polo-collar-t-shirt/37403901/buy
+                  - generic [ref=e897] [cursor=pointer]: NEW
+                  - generic [ref=e898] [cursor=pointer]:
+                    - heading "lil berry" [level=3] [ref=e899] [cursor=pointer]
+                    - heading "Boys Striped T-shirt" [level=4] [ref=e900] [cursor=pointer]
+                    - generic [ref=e901] [cursor=pointer]:
+                      - generic [ref=e902] [cursor=pointer]:
+                        - generic [ref=e903] [cursor=pointer]: Rs. 585
+                        - generic [ref=e904] [cursor=pointer]: Rs. 999
+                      - generic [ref=e905] [cursor=pointer]: (41% OFF)
+              - listitem [ref=e906]:
+                - link "Marks & Spencer Boys T-shirt Rs. 479Rs. 799(40% OFF) Only Few Left!" [ref=e907] [cursor=pointer]:
+                  - /url: tshirts/marks+%26+spencer/marks--spencer-boys-drop-shoulder-sleeves-t-shirt/32547098/buy
+                  - generic [ref=e912] [cursor=pointer]:
+                    - heading "Marks & Spencer" [level=3] [ref=e913] [cursor=pointer]
+                    - heading "Boys T-shirt" [level=4] [ref=e914] [cursor=pointer]
+                    - generic [ref=e915] [cursor=pointer]:
+                      - generic [ref=e916] [cursor=pointer]:
+                        - generic [ref=e917] [cursor=pointer]: Rs. 479
+                        - generic [ref=e918] [cursor=pointer]: Rs. 799
+                      - generic [ref=e919] [cursor=pointer]: (40% OFF)
+                    - generic [ref=e920] [cursor=pointer]: Only Few Left!
+              - listitem [ref=e921]:
+                - generic [ref=e922]:
+                  - generic [ref=e923]: "4.7"
+                  - generic [ref=e925]:
+                    - generic [ref=e926]: "|"
+                    - text: "43"
+                - link "United Colors of Benetton Boys Polo Cotton T-shirt Rs. 499Rs. 999(50% OFF)" [ref=e927] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-polo-collar-pure-cotton-t-shirt/35076573/buy
+                  - generic [ref=e932] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e933] [cursor=pointer]
+                    - heading "Boys Polo Cotton T-shirt" [level=4] [ref=e934] [cursor=pointer]
+                    - generic [ref=e935] [cursor=pointer]:
+                      - generic [ref=e936] [cursor=pointer]:
+                        - generic [ref=e937] [cursor=pointer]: Rs. 499
+                        - generic [ref=e938] [cursor=pointer]: Rs. 999
+                      - generic [ref=e939] [cursor=pointer]: (50% OFF)
+              - listitem [ref=e940]:
+                - generic [ref=e941]:
+                  - generic [ref=e942]: "5"
+                  - generic [ref=e944]:
+                    - generic [ref=e945]: "|"
+                    - text: "16"
+                - generic [ref=e946]: AD
+                - link "NEW lil berry Boys Striped Polo T-shirt Rs. 585Rs. 999(41% OFF)" [ref=e947] [cursor=pointer]:
+                  - /url: tshirts/lil+berry/lil-berry-boys-striped-polo-collar-t-shirt/37403900/buy
+                  - generic [ref=e952] [cursor=pointer]: NEW
+                  - generic [ref=e953] [cursor=pointer]:
+                    - heading "lil berry" [level=3] [ref=e954] [cursor=pointer]
+                    - heading "Boys Striped Polo T-shirt" [level=4] [ref=e955] [cursor=pointer]
+                    - generic [ref=e956] [cursor=pointer]:
+                      - generic [ref=e957] [cursor=pointer]:
+                        - generic [ref=e958] [cursor=pointer]: Rs. 585
+                        - generic [ref=e959] [cursor=pointer]: Rs. 999
+                      - generic [ref=e960] [cursor=pointer]: (41% OFF)
+              - listitem [ref=e961]:
+                - generic [ref=e962]:
+                  - generic [ref=e963]: "4.2"
+                  - generic [ref=e965]:
+                    - generic [ref=e966]: "|"
+                    - text: "359"
+                - link "HELLCAT Boys Pack of 2 Cotton T-shirt Rs. 247Rs. 2598(Rs. 2351 OFF)" [ref=e967] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-2-printed-cotton-t-shirt/22203570/buy
+                  - generic [ref=e972] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e973] [cursor=pointer]
+                    - heading "Boys Pack of 2 Cotton T-shirt" [level=4] [ref=e974] [cursor=pointer]
+                    - generic [ref=e975] [cursor=pointer]:
+                      - generic [ref=e976] [cursor=pointer]:
+                        - generic [ref=e977] [cursor=pointer]: Rs. 247
+                        - generic [ref=e978] [cursor=pointer]: Rs. 2598
+                      - generic [ref=e979] [cursor=pointer]: (Rs. 2351 OFF)
+              - listitem [ref=e980]:
+                - generic [ref=e981]:
+                  - generic [ref=e982]: "4.7"
+                  - generic [ref=e984]:
+                    - generic [ref=e985]: "|"
+                    - text: "54"
+                - link "United Colors of Benetton Boys Cotton Polo Collar Tshirt Rs. 688Rs. 1299(47% OFF)" [ref=e986] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-pure-cotton-striped-polo-collar-t-shirt/35076589/buy
+                  - generic [ref=e991] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e992] [cursor=pointer]
+                    - heading "Boys Cotton Polo Collar Tshirt" [level=4] [ref=e993] [cursor=pointer]
+                    - generic [ref=e994] [cursor=pointer]:
+                      - generic [ref=e995] [cursor=pointer]:
+                        - generic [ref=e996] [cursor=pointer]: Rs. 688
+                        - generic [ref=e997] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e998] [cursor=pointer]: (47% OFF)
+              - listitem [ref=e999]:
+                - generic [ref=e1000]:
+                  - generic [ref=e1001]: "4.4"
+                  - generic [ref=e1003]:
+                    - generic [ref=e1004]: "|"
+                    - text: "526"
+                - generic [ref=e1005]: AD
+                - link "United Colors of Benetton Boys Solid Polo T-shirt Rs. 509Rs. 999(49% OFF)" [ref=e1006] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-solid-polo-t-shirt/32634933/buy
+                  - generic [ref=e1011] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e1012] [cursor=pointer]
+                    - heading "Boys Solid Polo T-shirt" [level=4] [ref=e1013] [cursor=pointer]
+                    - generic [ref=e1014] [cursor=pointer]:
+                      - generic [ref=e1015] [cursor=pointer]:
+                        - generic [ref=e1016] [cursor=pointer]: Rs. 509
+                        - generic [ref=e1017] [cursor=pointer]: Rs. 999
+                      - generic [ref=e1018] [cursor=pointer]: (49% OFF)
+              - listitem [ref=e1019]:
+                - generic [ref=e1020]:
+                  - generic [ref=e1021]: "4.4"
+                  - generic [ref=e1023]:
+                    - generic [ref=e1024]: "|"
+                    - text: "34"
+                - link "ADIDAS Kids Linear Printed T-shirt Rs. 791Rs. 1199(34% OFF)" [ref=e1025] [cursor=pointer]:
+                  - /url: tshirts/adidas/adidas-kids-linear-brand-name-printed-aeroready-t-shirt/24172700/buy
+                  - generic [ref=e1030] [cursor=pointer]:
+                    - heading "ADIDAS" [level=3] [ref=e1031] [cursor=pointer]
+                    - heading "Kids Linear Printed T-shirt" [level=4] [ref=e1032] [cursor=pointer]
+                    - generic [ref=e1033] [cursor=pointer]:
+                      - generic [ref=e1034] [cursor=pointer]:
+                        - generic [ref=e1035] [cursor=pointer]: Rs. 791
+                        - generic [ref=e1036] [cursor=pointer]: Rs. 1199
+                      - generic [ref=e1037] [cursor=pointer]: (34% OFF)
+              - listitem [ref=e1038]:
+                - generic [ref=e1039]:
+                  - generic [ref=e1040]: "4.4"
+                  - generic [ref=e1042]:
+                    - generic [ref=e1043]: "|"
+                    - text: "38"
+                - link "United Colors of Benetton Boys Pure Cotton T-Shirt Rs. 688Rs. 1299(47% OFF)" [ref=e1044] [cursor=pointer]:
+                  - /url: tshirts/united+colors+of+benetton/united-colors-of-benetton-boys-pure-cotton-t-shirt-with-applique-detail/35076613/buy
+                  - generic [ref=e1049] [cursor=pointer]:
+                    - heading "United Colors of Benetton" [level=3] [ref=e1050] [cursor=pointer]
+                    - heading "Boys Pure Cotton T-Shirt" [level=4] [ref=e1051] [cursor=pointer]
+                    - generic [ref=e1052] [cursor=pointer]:
+                      - generic [ref=e1053] [cursor=pointer]:
+                        - generic [ref=e1054] [cursor=pointer]: Rs. 688
+                        - generic [ref=e1055] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e1056] [cursor=pointer]: (47% OFF)
+              - listitem [ref=e1057]:
+                - generic [ref=e1058]:
+                  - generic [ref=e1059]: "2.4"
+                  - generic [ref=e1061]:
+                    - generic [ref=e1062]: "|"
+                    - text: "5"
+                - generic [ref=e1063]: AD
+                - link "NEW Wear Your Opinion Boys Tshirts Rs. 439Rs. 799(45% OFF)" [ref=e1064] [cursor=pointer]:
+                  - /url: tshirts/wear+your+opinion/wear-your-opinion-boys-tshirts/37756559/buy
+                  - generic [ref=e1069] [cursor=pointer]: NEW
+                  - generic [ref=e1070] [cursor=pointer]:
+                    - heading "Wear Your Opinion" [level=3] [ref=e1071] [cursor=pointer]
+                    - heading "Boys Tshirts" [level=4] [ref=e1072] [cursor=pointer]
+                    - generic [ref=e1073] [cursor=pointer]:
+                      - generic [ref=e1074] [cursor=pointer]:
+                        - generic [ref=e1075] [cursor=pointer]: Rs. 439
+                        - generic [ref=e1076] [cursor=pointer]: Rs. 799
+                      - generic [ref=e1077] [cursor=pointer]: (45% OFF)
+              - listitem [ref=e1078]:
+                - generic [ref=e1079]:
+                  - generic [ref=e1080]: "2.2"
+                  - generic [ref=e1082]:
+                    - generic [ref=e1083]: "|"
+                    - text: "140"
+                - link "YK Boys Printed Applique T-shirt Rs. 480Rs. 1299(63% OFF)" [ref=e1084] [cursor=pointer]:
+                  - /url: tshirts/yk/yk-boys-printed-applique-t-shirt/33457909/buy
+                  - generic [ref=e1089] [cursor=pointer]:
+                    - heading "YK" [level=3] [ref=e1090] [cursor=pointer]
+                    - heading "Boys Printed Applique T-shirt" [level=4] [ref=e1091] [cursor=pointer]
+                    - generic [ref=e1092] [cursor=pointer]:
+                      - generic [ref=e1093] [cursor=pointer]:
+                        - generic [ref=e1094] [cursor=pointer]: Rs. 480
+                        - generic [ref=e1095] [cursor=pointer]: Rs. 1299
+                      - generic [ref=e1096] [cursor=pointer]: (63% OFF)
+              - listitem [ref=e1097]:
+                - generic [ref=e1098]:
+                  - generic [ref=e1099]: "4"
+                  - generic [ref=e1101]:
+                    - generic [ref=e1102]: "|"
+                    - text: "624"
+                - link "HELLCAT Boys Pack of 2 Cotton T-shirt Rs. 259Rs. 2598(Rs. 2339 OFF)" [ref=e1103] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-2-printed-cotton-t-shirt/22203558/buy
+                  - generic [ref=e1108] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e1109] [cursor=pointer]
+                    - heading "Boys Pack of 2 Cotton T-shirt" [level=4] [ref=e1110] [cursor=pointer]
+                    - generic [ref=e1111] [cursor=pointer]:
+                      - generic [ref=e1112] [cursor=pointer]:
+                        - generic [ref=e1113] [cursor=pointer]: Rs. 259
+                        - generic [ref=e1114] [cursor=pointer]: Rs. 2598
+                      - generic [ref=e1115] [cursor=pointer]: (Rs. 2339 OFF)
+              - listitem [ref=e1116]:
+                - generic [ref=e1117]:
+                  - generic [ref=e1118]: "4.4"
+                  - generic [ref=e1120]:
+                    - generic [ref=e1121]: "|"
+                    - text: "167"
+                - generic [ref=e1122]: AD
+                - link "RARE ONES Boys Solid Round Neck T-shirt Rs. 499Rs. 999(50% OFF)" [ref=e1123] [cursor=pointer]:
+                  - /url: tshirts/rare+ones/rare-ones-boys-embroidered-t-shirt/30789932/buy
+                  - generic [ref=e1128] [cursor=pointer]:
+                    - heading "RARE ONES" [level=3] [ref=e1129] [cursor=pointer]
+                    - heading "Boys Solid Round Neck T-shirt" [level=4] [ref=e1130] [cursor=pointer]
+                    - generic [ref=e1131] [cursor=pointer]:
+                      - generic [ref=e1132] [cursor=pointer]:
+                        - generic [ref=e1133] [cursor=pointer]: Rs. 499
+                        - generic [ref=e1134] [cursor=pointer]: Rs. 999
+                      - generic [ref=e1135] [cursor=pointer]: (50% OFF)
+              - listitem [ref=e1136]:
+                - generic [ref=e1137]:
+                  - generic [ref=e1138]: "4"
+                  - generic [ref=e1140]:
+                    - generic [ref=e1141]: "|"
+                    - text: 2.7k
+                - link "HELLCAT Boys Pack Of 2 Cotton T-shirt Rs. 259Rs. 2598(Rs. 2339 OFF)" [ref=e1142] [cursor=pointer]:
+                  - /url: tshirts/hellcat/hellcat-boys-pack-of-2-typography-printed-cotton-t-shirt/22203536/buy
+                  - generic [ref=e1147] [cursor=pointer]:
+                    - heading "HELLCAT" [level=3] [ref=e1148] [cursor=pointer]
+                    - heading "Boys Pack Of 2 Cotton T-shirt" [level=4] [ref=e1149] [cursor=pointer]
+                    - generic [ref=e1150] [cursor=pointer]:
+                      - generic [ref=e1151] [cursor=pointer]:
+                        - generic [ref=e1152] [cursor=pointer]: Rs. 259
+                        - generic [ref=e1153] [cursor=pointer]: Rs. 2598
+                      - generic [ref=e1154] [cursor=pointer]: (Rs. 2339 OFF)
+              - listitem [ref=e1155]:
+                - generic [ref=e1156]:
+                  - generic [ref=e1157]: "4.3"
+                  - generic [ref=e1159]:
+                    - generic [ref=e1160]: "|"
+                    - text: "531"
+                - link "KiddoPanti Kids High Neck Cotton T-shirt Rs. 452Rs. 599(25% OFF)" [ref=e1161] [cursor=pointer]:
+                  - /url: tshirts/kiddopanti/kiddopanti-kids-high-neck-cotton-t-shirt/21191586/buy
+                  - generic [ref=e1166] [cursor=pointer]:
+                    - heading "KiddoPanti" [level=3] [ref=e1167] [cursor=pointer]
+                    - heading "Kids High Neck Cotton T-shirt" [level=4] [ref=e1168] [cursor=pointer]
+                    - generic [ref=e1169] [cursor=pointer]:
+                      - generic [ref=e1170] [cursor=pointer]:
+                        - generic [ref=e1171] [cursor=pointer]: Rs. 452
+                        - generic [ref=e1172] [cursor=pointer]: Rs. 599
+                      - generic [ref=e1173] [cursor=pointer]: (25% OFF)
+              - listitem [ref=e1174]:
+                - generic [ref=e1175]:
+                  - generic [ref=e1176]: "4.4"
+                  - generic [ref=e1178]:
+                    - generic [ref=e1179]: "|"
+                    - text: "12"
+                - generic [ref=e1180]: AD
+                - link "RARE ONES Boys Printed T-shirt Rs. 399Rs. 999(60% OFF) Only Few Left!" [ref=e1181] [cursor=pointer]:
+                  - /url: tshirts/rare+ones/rare-ones-boys-regular-placement-print-t-shirt/30889849/buy
+                  - generic [ref=e1186] [cursor=pointer]:
+                    - heading "RARE ONES" [level=3] [ref=e1187] [cursor=pointer]
+                    - heading "Boys Printed T-shirt" [level=4] [ref=e1188] [cursor=pointer]
+                    - generic [ref=e1189] [cursor=pointer]:
+                      - generic [ref=e1190] [cursor=pointer]:
+                        - generic [ref=e1191] [cursor=pointer]: Rs. 399
+                        - generic [ref=e1192] [cursor=pointer]: Rs. 999
+                      - generic [ref=e1193] [cursor=pointer]: (60% OFF)
+                    - generic [ref=e1194] [cursor=pointer]: Only Few Left!
+              - listitem [ref=e1195]
+              - listitem [ref=e1196]
+              - listitem
+              - listitem
+              - listitem
+            - list [ref=e1198]:
+              - listitem: Page 1
+              - listitem: Previous
+              - listitem [ref=e1199]: Page 1 of 1337
+              - listitem [ref=e1200] [cursor=pointer]: Next
+            - generic [ref=e1204]:
+              - generic [ref=e1205]: Similar Products
+              - generic [ref=e1207] [cursor=pointer]: ✕
+    - paragraph [ref=e1211] [cursor=pointer]: UPTO ₹500 OFF
+  - contentinfo [ref=e1215]:
+    - generic [ref=e1216]:
+      - generic [ref=e1217]:
+        - generic [ref=e1218]:
+          - paragraph [ref=e1219]:
+            - link "ONLINE SHOPPING" [ref=e1220] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=e1221] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=e1222] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=e1223] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=e1224] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=e1225] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=e1226] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=e1227] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=e1228] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=e1229]: USEFUL LINKS
+          - link "Blog" [ref=e1230] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=e1231] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=e1232] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=e1233] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=e1234] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=e1235] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=e1236] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=e1237]:
+          - paragraph [ref=e1238]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=e1239] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=e1240] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=e1241] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=e1242] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=e1243] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=e1244] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=e1245] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Returns" [ref=e1246] [cursor=pointer]:
+            - /url: /faqs#returns
+          - link "Privacy policy" [ref=e1247] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=e1248] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=e1249] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=e1250]:
+          - paragraph [ref=e1251]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=e1252]: KEEP IN TOUCH
+          - link [ref=e1253] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=e1255]:
+          - generic [ref=e1259]:
+            - strong [ref=e1260]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=e1264]:
+            - strong [ref=e1265]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=e1267]:
+        - separator [ref=e1268]
+        - generic [ref=e1269]: POPULAR SEARCHES
+        - generic [ref=e1270]:
+          - link "Adidas |" [ref=e1271] [cursor=pointer]:
+            - /url: /adidas
+          - link "Arrow |" [ref=e1272] [cursor=pointer]:
+            - /url: /arrow
+          - link "Fila |" [ref=e1273] [cursor=pointer]:
+            - /url: /fila
+          - link "Online Shopping |" [ref=e1274] [cursor=pointer]:
+            - /url: /
+          - link "Nike |" [ref=e1275] [cursor=pointer]:
+            - /url: /nike
+          - link "Pepe Jeans |" [ref=e1276] [cursor=pointer]:
+            - /url: /pepe-jeans
+          - link "Puma |" [ref=e1277] [cursor=pointer]:
+            - /url: /puma
+          - link "United Colors of Benetton |" [ref=e1278] [cursor=pointer]:
+            - /url: /united-colors-of-benetton
+          - link "Fastrack |" [ref=e1279] [cursor=pointer]:
+            - /url: /fastrack
+          - link "Shorts |" [ref=e1280] [cursor=pointer]:
+            - /url: /men-shorts
+          - link "Being Human |" [ref=e1281] [cursor=pointer]:
+            - /url: /being-human
+          - link "Skirts |" [ref=e1282] [cursor=pointer]:
+            - /url: /women-shorts-skirts
+          - link "Woodland |" [ref=e1283] [cursor=pointer]:
+            - /url: /woodland
+          - link "Supra |" [ref=e1284] [cursor=pointer]:
+            - /url: /supra
+          - link "Dresses |" [ref=e1285] [cursor=pointer]:
+            - /url: /dresses
+          - link "Clothing |" [ref=e1286] [cursor=pointer]:
+            - /url: /clothing
+          - link "Jewellery |" [ref=e1287] [cursor=pointer]:
+            - /url: /jewellery
+          - link "T-shirts |" [ref=e1288] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Shoes |" [ref=e1289] [cursor=pointer]:
+            - /url: /shoes
+          - link "Bags |" [ref=e1290] [cursor=pointer]:
+            - /url: /bags
+          - link "Watches |" [ref=e1291] [cursor=pointer]:
+            - /url: /watches
+          - link "Caps |" [ref=e1292] [cursor=pointer]:
+            - /url: /caps
+          - link "Shirts |" [ref=e1293] [cursor=pointer]:
+            - /url: /shirts
+          - link "Backpacks |" [ref=e1294] [cursor=pointer]:
+            - /url: /backpacks
+          - link "Flip Flops |" [ref=e1295] [cursor=pointer]:
+            - /url: /flip-flops
+          - link "Sunglasses |" [ref=e1296] [cursor=pointer]:
+            - /url: /sunglasses
+          - link "Kurtas |" [ref=e1297] [cursor=pointer]:
+            - /url: /kurtas
+          - link "Lingerie |" [ref=e1298] [cursor=pointer]:
+            - /url: /lingerie
+          - link "Jackets |" [ref=e1299] [cursor=pointer]:
+            - /url: /jackets
+          - link "Skechers |" [ref=e1300] [cursor=pointer]:
+            - /url: /skechers
+          - link "Saree |" [ref=e1301] [cursor=pointer]:
+            - /url: /saree
+          - link "Sandals |" [ref=e1302] [cursor=pointer]:
+            - /url: /sandals
+          - link "Puma Tshirts |" [ref=e1303] [cursor=pointer]:
+            - /url: /puma-tshirts
+          - link "Woodland Shoes |" [ref=e1304] [cursor=pointer]:
+            - /url: /woodland-shoes
+          - link "Titan Watches |" [ref=e1305] [cursor=pointer]:
+            - /url: /titan-watches
+          - link "Fastrack Watches |" [ref=e1306] [cursor=pointer]:
+            - /url: /fastrack-watches
+          - link "Wrangler Shirts |" [ref=e1307] [cursor=pointer]:
+            - /url: /wrangler-shirts
+          - link "Adidas Tshirts |" [ref=e1308] [cursor=pointer]:
+            - /url: /adidas-tshirts
+          - link "Nike Shoes |" [ref=e1309] [cursor=pointer]:
+            - /url: /nike-shoes
+          - link "Roadster Shirts |" [ref=e1310] [cursor=pointer]:
+            - /url: /roadster-shirts
+          - link "Casual Shoes |" [ref=e1311] [cursor=pointer]:
+            - /url: /casual-shoes
+          - link "Running Shoes |" [ref=e1312] [cursor=pointer]:
+            - /url: /running-shoes
+          - link "Nike Sports Shoes |" [ref=e1313] [cursor=pointer]:
+            - /url: /nike-sports-shoes
+          - link "Jeans |" [ref=e1314] [cursor=pointer]:
+            - /url: /jeans
+          - link "Being Human Tshirts |" [ref=e1315] [cursor=pointer]:
+            - /url: /being-human-tshirts
+          - link "Converse Shoes |" [ref=e1316] [cursor=pointer]:
+            - /url: /converse-shoes
+          - link "Cricket Shoes" [ref=e1317] [cursor=pointer]:
+            - /url: /cricket-shoes
+      - generic [ref=e1318]:
+        - generic [ref=e1319]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=e1320] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=e1321]: © 2025 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=e1323] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
+  - generic [ref=e1324]:
+    - img [ref=e1327] [cursor=pointer]
+    - generic [ref=e1329] [cursor=pointer]:
+      - generic [ref=e1330] [cursor=pointer]:
+        - img "Icon" [ref=e1331] [cursor=pointer]
+        - img [ref=e1333] [cursor=pointer]
+      - generic [ref=e1335] [cursor=pointer]: Hey, it’s happening!! 🎉
+```

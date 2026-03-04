@@ -1,0 +1,585 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - generic [ref=e7]:
+          - link "Men" [ref=e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=e27]:
+            - link "Studio" [ref=e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=e30]: new
+      - generic [ref=e31]:
+        - generic [ref=e35]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=e37] [cursor=pointer]: Wishlist
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=e39] [cursor=pointer]: Bag
+      - textbox "Search for products, brands and more" [ref=e41]
+  - generic [ref=e45]:
+    - main [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e61]:
+          - generic:
+            - generic:
+              - link:
+                - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Deal%20of%20the%20Day
+                - img [ref=e62] [cursor=pointer]
+        - generic [ref=e67]:
+          - generic [ref=e71]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/myntra?f=Gender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3APrice%20Crash
+                  - img [ref=e72] [cursor=pointer]
+          - generic [ref=e76]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/myntra?f=Gender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3APrice%20Crash
+                  - img [ref=e77] [cursor=pointer]
+        - generic [ref=e82]:
+          - generic [ref=e86]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/watches?sort=popularity&f=Brand%3AMichael%20Kors%3A%3ACategories%3AWatches&rawQuery=watches
+                  - img [ref=e87] [cursor=pointer]
+          - generic [ref=e91]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/loreal-paris?sort=popularity&f=Brand%3ALOreal&rawQuery=loreal%20paris&pinProductsCsv=19202682%2C35265163%2C32299938%2C12371142%2C11178294%2C29942013%2C36086403%2C19469326%2C135701%2C27027858
+                  - img [ref=e92] [cursor=pointer]
+          - generic [ref=e96]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/jack-and-jones?sort=popularity&f=Categories%3AJackets%2CJeans%2CShirts%2CSweaters%2CSweatshirts%2CTrousers%2CTshirts%3A%3AGender%3Amen%2Cmen%20women&rawQuery=Jack%20%26Jones
+                  - img [ref=e97] [cursor=pointer]
+        - generic [ref=e106]:
+          - generic:
+            - generic:
+              - link:
+                - /url: https://www.myntra.com/shop/eorsms
+                - img [ref=e107] [cursor=pointer]
+        - generic [ref=e116]:
+          - generic:
+            - generic:
+              - link:
+                - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Deal%20of%20the%20Day
+                - img [ref=e117] [cursor=pointer]
+        - generic [ref=e121]:
+          - generic [ref=e123]:
+            - generic [ref=e128]:
+              - link [ref=e135] [cursor=pointer]:
+                - /url: https://www.myntra.com/mfb-brands?f=Brand%3AFrench%20Connection%2CKenneth%20Cole%2CKiller%2CMetronaut%2CProvogue%2CRoadster%2CWROGN%3A%3ACategories%3ATrolley%20Bag%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A1199.0_16000.0_1199.%20TO%2016000.0&rawQuery=mfb%20brands
+              - link [ref=e143] [cursor=pointer]:
+                - /url: https://www.myntra.com/women-accessories?f=Brand%3APeter%20Jones%20Eyewear%2CTed%20Smith%2CVincent%20Chase%2CVoyage%3A%3ACategories%3AFrames%2CSunglasses&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0
+              - link [ref=e151] [cursor=pointer]:
+                - /url: https://www.myntra.com/accessories?f=Bag%20Type%3ASuitcase%3A%3ABrand%3AAeropostale%2CAristocrat%2CKiller%2CMetronaut%2CNasher%20Miles%2CRoadster%2CSWISS%20MILITARY%2CSafari%2CSkybags%2CTeakwood%20Leathers%2CUrban%20Jungle%2CV%20By%20Verage%2CVERAGE%2CVIP%2CWROGN%2CWildcraft%2Cuppercase%3A%3ACategories%3ATrolley%20Bag&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=Accessories
+              - link [ref=e159] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bags-backpacks?f=Brand%3AAMERICAN%20TOURISTER%2CAeropostale%2CArctic%20Fox%2CAristocrat%2CAssembly%2CCAT%2CDailyObjects%2CEUME%2CF%20Gear%2CFUR%20JADEN%2CGear%2CGenie%2CHRX%20by%20Hrithik%20Roshan%2CHarissons%2CHerschel%2CHidesign%2CImpulse%2CJack%20%26%20Jones%2CJeep%2CLAVIE%20SPORT%2CLevis%2CMOKOBARA%2CNasher%20Miles%2CProvogue%2CREDHORNS%2CRed%20Lemon%2CRed%20Tape%2CSWISS%20MILITARY%2CSafari%2CSkybags%2CTHE%20CLOWNFISH%2CTeakwood%20Leathers%2CTommy%20Hilfiger%2CUnited%20Colors%20of%20Benetton%2CWROGN%2CWildcraft%2Cuppercase%3A%3ACategories%3ABackpacks&rf=Price%3A400.0_17000.0_400.0%20TO%2017000.0
+              - link [ref=e167] [cursor=pointer]:
+                - /url: https://www.myntra.com/converse-fila?rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0&rawQuery=converse%20fila
+            - generic [ref=e173]:
+              - link [ref=e180] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3ABEAT%20LONDON%20by%20PEPE%20JEANS%2CCelio%2CDenizen%20From%20Levis%2CFlying%20Machine%2CIndian%20Terrain%2CJack%20%26%20Jones%2CLevis%2CLouis%20Philippe%2CLouis%20Philippe%20ATHPLAY%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxure%20by%20Louis%20Philippe%2CPepe%2CPepe%20Jeans%2CSPYKAR%2CTHE%20BEAR%20HOUSE%2CU.S.%20Polo%20Assn.%2CU.S.%20Polo%20Assn.%20Denim%20Co.%2CU.S.%20Polo%20Assn.%20Tailored%2CUnderJeans%20by%20Spykar%2CUnited%20Colors%20of%20Benetton%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e188] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAndamen%2CCalvin%20Klein%2CCalvin%20Klein%20Jeans%2CCalvin%20Klein%20Underwear%2CIndian%20Terrain%2CRARE%20RABBIT%2CTommy%20Hilfiger%2CU.S.%20Polo%20Assn.%20Tailored%2CUnited%20Colors%20of%20Benetton%3A%3ACategories%3ACoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e196] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AA.T.U.N.%2CAndamen%2CBOMBAY%20TROOPER%2CBewakoof%2CBewakoof%20AIR%2CBewakoof%20Heavy%20Duty%2CBewakoof%20Plus%2CBeyoung%2CBonkers%20Corner%2CCHKOKKO%2CCHKOKKO%20Plus%2CCrimsoune%20Club%2CCrocodile%2CFREAKINS%2CGRITSTONES%2CGlobus%2CIZF%2CNOBERO%2CPowerlook%2CQAROT%20MEN%2CRARE%20RABBIT%2CRigo%2CSHOWOFF%2CSHOWOFF%20Plus%2CSHOWOFFFF%2CSnitch%2CTHE%20CLOTHING%20FACTORY%2CThe%20Dance%20Bible%2CThe%20Souled%20Store%2CThe%20Veshti%20Company%2CUrbano%20Fashion%2CUrbano%20Plus%2CVEIRDO%2CWear%20Your%20Opinion%2Cbummer%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rf=Discount%20Range%3A65.0_100.0_65.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e204] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAllen%20Solly%2CAllen%20Solly%20Sport%2CAllen%20Solly%20Tribe%2CBlackberrys%2CEthnix%20by%20Raymond%2CLouis%20Philippe%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxure%20by%20Louis%20Philippe%2CPark%20Avenue%2CRaymond%2CSleepZ%20by%20Raymond%2CVAN%20HEUSEN%20DENIM%20LABS%2CVan%20Heusen%2CVan%20Heusen%20Flex%2CVan%20Heusen%20Innerwear%2CVan%20Heusen%20Sport%3A%3ACategories%3ABlazers%2CCoats%2CJackets%2CShirts%2CSuits%2CSweaters%2CSweatshirts%2CTrousers%2CTshirts&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e212] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3ACalvin%20Klein%2CCalvin%20Klein%20Underwear%2CDAMENSCH%2CJack%20%26%20Jones%2CLevis%2CPepe%20Jeans%2CRARE%20RABBIT%2CTommy%20Hilfiger%2CU.S.%20Polo%20Assn.%2CUnderJeans%20by%20Spykar%2CXYXX%3A%3ACategories%3ABoxers%2CBriefs%2CInnerwear%20Vests%2CNight%20suits%2CThermal%20Bottoms%2CThermal%20Set%2CThermal%20Tops%2CTrunk&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e220] [cursor=pointer]:
+                - /url: https://www.myntra.com/apparel?f=Brand%3AFrench%20Connection%2CNautica%2CWROGN%2CWROGN%20ACTIVE%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=apparel
+            - generic [ref=e226]:
+              - link [ref=e233] [cursor=pointer]:
+                - /url: https://www.myntra.com/kuber-industries?rf=Discount%20Range%3A70.0_100.0_70.0%20TO%20100.0&rawQuery=kuber%20industries
+              - link [ref=e241] [cursor=pointer]:
+                - /url: https://www.myntra.com/risingstarfashion?&f=Brand%3AGIVA%2CPALMONAS&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=risingstarfashion
+              - link [ref=e249] [cursor=pointer]:
+                - /url: https://www.myntra.com/home-furnishing?f=Categories%3ABlankets%20Quilts%20and%20Dohars&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0
+              - link [ref=e257] [cursor=pointer]:
+                - /url: https://www.myntra.com/the-better-home?rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=the%20better%20home
+              - link [ref=e265] [cursor=pointer]:
+                - /url: https://www.myntra.com/risingstarfashion?f=Brand%3APriyaasi%2CYellow%20Chimes&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&rawQuery=risingstarfashion
+              - link [ref=e273] [cursor=pointer]:
+                - /url: https://www.myntra.com/home-furnishing?f=Categories%3AElectric%20Kettle
+            - generic [ref=e279]:
+              - link [ref=e286] [cursor=pointer]:
+                - /url: https://www.myntra.com/hrx?f=Gender%3Amen%2Cmen%2Cwomen&rf=Discount%20Range%3A70.0_100.0_70.0%20TO%20100.0&rawQuery=hrx
+              - link [ref=e294] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AArrow%2CArrow%20New%20York%2CBlackberrys%2CEthnix%20by%20Raymond%2CPark%20Avenue%2CRaymond%3A%3ACategories%3ABlazers%2CShirts%2CSuits%2CTrousers%2CTshirts&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e302] [cursor=pointer]:
+                - /url: https://www.myntra.com/omniuniquedec2025?sort=recommended&f=Brand%3APepe%20Jeans&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0
+              - link [ref=e310] [cursor=pointer]:
+                - /url: https://www.myntra.com/apparel?f=Brand%3AFrench%20Connection%2CNautica%2CWROGN%2CWROGN%20ACTIVE%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=apparel
+              - link [ref=e318] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAllen%20Solly%2CAllen%20Solly%20Sport%2CAllen%20Solly%20Tribe%2CBlackberrys%2CEthnix%20by%20Raymond%2CLouis%20Philippe%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxure%20by%20Louis%20Philippe%2CPark%20Avenue%2CRaymond%2CSleepZ%20by%20Raymond%2CVAN%20HEUSEN%20DENIM%20LABS%2CVan%20Heusen%2CVan%20Heusen%20Flex%2CVan%20Heusen%20Innerwear%2CVan%20Heusen%20Sport%3A%3ACategories%3ABlazers%2CCoats%2CJackets%2CShirts%2CSuits%2CSweaters%2CSweatshirts%2CTrousers%2CTshirts&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=mens%20apparel
+            - generic [ref=e324]:
+              - link [ref=e331] [cursor=pointer]:
+                - /url: https://www.myntra.com/mfb-brands?f=Brand%3AFrench%20Connection%2CKenneth%20Cole%2CKiller%2CMetronaut%2CProvogue%2CRoadster%2CWROGN%3A%3ACategories%3ATrolley%20Bag%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A1199.0_16000.0_1199.%20TO%2016000.0&rawQuery=mfb%20brands
+              - link [ref=e339] [cursor=pointer]:
+                - /url: https://www.myntra.com/women-accessories?f=Brand%3APeter%20Jones%20Eyewear%2CTed%20Smith%2CVincent%20Chase%2CVoyage%3A%3ACategories%3AFrames%2CSunglasses&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0
+              - link [ref=e347] [cursor=pointer]:
+                - /url: https://www.myntra.com/accessories?f=Bag%20Type%3ASuitcase%3A%3ABrand%3AAeropostale%2CAristocrat%2CKiller%2CMetronaut%2CNasher%20Miles%2CRoadster%2CSWISS%20MILITARY%2CSafari%2CSkybags%2CTeakwood%20Leathers%2CUrban%20Jungle%2CV%20By%20Verage%2CVERAGE%2CVIP%2CWROGN%2CWildcraft%2Cuppercase%3A%3ACategories%3ATrolley%20Bag&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=Accessories
+              - link [ref=e355] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bags-backpacks?f=Brand%3AAMERICAN%20TOURISTER%2CAeropostale%2CArctic%20Fox%2CAristocrat%2CAssembly%2CCAT%2CDailyObjects%2CEUME%2CF%20Gear%2CFUR%20JADEN%2CGear%2CGenie%2CHRX%20by%20Hrithik%20Roshan%2CHarissons%2CHerschel%2CHidesign%2CImpulse%2CJack%20%26%20Jones%2CJeep%2CLAVIE%20SPORT%2CLevis%2CMOKOBARA%2CNasher%20Miles%2CProvogue%2CREDHORNS%2CRed%20Lemon%2CRed%20Tape%2CSWISS%20MILITARY%2CSafari%2CSkybags%2CTHE%20CLOWNFISH%2CTeakwood%20Leathers%2CTommy%20Hilfiger%2CUnited%20Colors%20of%20Benetton%2CWROGN%2CWildcraft%2Cuppercase%3A%3ACategories%3ABackpacks&rf=Price%3A400.0_17000.0_400.0%20TO%2017000.0
+              - link [ref=e363] [cursor=pointer]:
+                - /url: https://www.myntra.com/converse-fila?rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0&rawQuery=converse%20fila
+            - generic [ref=e369]:
+              - link [ref=e376] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3ABEAT%20LONDON%20by%20PEPE%20JEANS%2CCelio%2CDenizen%20From%20Levis%2CFlying%20Machine%2CIndian%20Terrain%2CJack%20%26%20Jones%2CLevis%2CLouis%20Philippe%2CLouis%20Philippe%20ATHPLAY%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxure%20by%20Louis%20Philippe%2CPepe%2CPepe%20Jeans%2CSPYKAR%2CTHE%20BEAR%20HOUSE%2CU.S.%20Polo%20Assn.%2CU.S.%20Polo%20Assn.%20Denim%20Co.%2CU.S.%20Polo%20Assn.%20Tailored%2CUnderJeans%20by%20Spykar%2CUnited%20Colors%20of%20Benetton%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rf=Discount%20Range%3A60.0_100.0_60.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e384] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAndamen%2CCalvin%20Klein%2CCalvin%20Klein%20Jeans%2CCalvin%20Klein%20Underwear%2CIndian%20Terrain%2CRARE%20RABBIT%2CTommy%20Hilfiger%2CU.S.%20Polo%20Assn.%20Tailored%2CUnited%20Colors%20of%20Benetton%3A%3ACategories%3ACoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e392] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AA.T.U.N.%2CAndamen%2CBOMBAY%20TROOPER%2CBewakoof%2CBewakoof%20AIR%2CBewakoof%20Heavy%20Duty%2CBewakoof%20Plus%2CBeyoung%2CBonkers%20Corner%2CCHKOKKO%2CCHKOKKO%20Plus%2CCrimsoune%20Club%2CCrocodile%2CFREAKINS%2CGRITSTONES%2CGlobus%2CIZF%2CNOBERO%2CPowerlook%2CQAROT%20MEN%2CRARE%20RABBIT%2CRigo%2CSHOWOFF%2CSHOWOFF%20Plus%2CSHOWOFFFF%2CSnitch%2CTHE%20CLOTHING%20FACTORY%2CThe%20Dance%20Bible%2CThe%20Souled%20Store%2CThe%20Veshti%20Company%2CUrbano%20Fashion%2CUrbano%20Plus%2CVEIRDO%2CWear%20Your%20Opinion%2Cbummer%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rf=Discount%20Range%3A65.0_100.0_65.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e400] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAllen%20Solly%2CAllen%20Solly%20Sport%2CAllen%20Solly%20Tribe%2CBlackberrys%2CEthnix%20by%20Raymond%2CLouis%20Philippe%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxure%20by%20Louis%20Philippe%2CPark%20Avenue%2CRaymond%2CSleepZ%20by%20Raymond%2CVAN%20HEUSEN%20DENIM%20LABS%2CVan%20Heusen%2CVan%20Heusen%20Flex%2CVan%20Heusen%20Innerwear%2CVan%20Heusen%20Sport%3A%3ACategories%3ABlazers%2CCoats%2CJackets%2CShirts%2CSuits%2CSweaters%2CSweatshirts%2CTrousers%2CTshirts&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e408] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3ACalvin%20Klein%2CCalvin%20Klein%20Underwear%2CDAMENSCH%2CJack%20%26%20Jones%2CLevis%2CPepe%20Jeans%2CRARE%20RABBIT%2CTommy%20Hilfiger%2CU.S.%20Polo%20Assn.%2CUnderJeans%20by%20Spykar%2CXYXX%3A%3ACategories%3ABoxers%2CBriefs%2CInnerwear%20Vests%2CNight%20suits%2CThermal%20Bottoms%2CThermal%20Set%2CThermal%20Tops%2CTrunk&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0&rawQuery=mens%20apparel
+              - link [ref=e416] [cursor=pointer]:
+                - /url: https://www.myntra.com/apparel?f=Brand%3AFrench%20Connection%2CNautica%2CWROGN%2CWROGN%20ACTIVE%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&rawQuery=apparel
+          - list [ref=e418]:
+            - listitem [ref=e419] [cursor=pointer]:
+              - button "• 1" [ref=e420] [cursor=pointer]
+            - listitem [ref=e421] [cursor=pointer]:
+              - button "• 2" [ref=e422] [cursor=pointer]
+            - listitem [ref=e423] [cursor=pointer]:
+              - button "• 3" [ref=e424] [cursor=pointer]
+            - listitem [ref=e425] [cursor=pointer]:
+              - button "• 4" [ref=e426] [cursor=pointer]
+        - link [ref=e438] [cursor=pointer]:
+          - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Deal%20of%20the%20Day
+        - generic [ref=e444]:
+          - link [ref=e451] [cursor=pointer]:
+            - /url: https://www.myntra.com/fusion-wear?rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&sort=popularity
+          - link [ref=e459] [cursor=pointer]:
+            - /url: https://www.myntra.com/men-casual-wear?plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e467] [cursor=pointer]:
+            - /url: https://www.myntra.com/sports-wear?f=Gender%3Amen%2Cmen%20women&rawQuery=sports%20wear&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e475] [cursor=pointer]:
+            - /url: https://www.myntra.com/wsa-all-new?rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e483] [cursor=pointer]:
+            - /url: https://www.myntra.com/womens-western-wear?rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0
+          - link [ref=e491] [cursor=pointer]:
+            - /url: https://www.myntra.com/sport-apparel-?rawQuery=sport%20apparel%20
+        - generic [ref=e497]:
+          - link [ref=e504] [cursor=pointer]:
+            - /url: https://www.myntra.com/loungewear?plaEnabled=false&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e512] [cursor=pointer]:
+            - /url: https://www.myntra.com/men-innerwear?rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0
+          - link [ref=e520] [cursor=pointer]:
+            - /url: https://www.myntra.com/lingerie?rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e528] [cursor=pointer]:
+            - /url: https://www.myntra.com/watches?rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e536] [cursor=pointer]:
+            - /url: https://www.myntra.com/beauty-page-appliances?rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0
+          - link [ref=e544] [cursor=pointer]:
+            - /url: https://www.myntra.com/grooming?f=Brand%3ABeardhood%2CBombay%20Shaving%20Company%2CFoolzy%2CTHE%20MAN%20COMPANY%2CUstraa&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0
+        - generic [ref=e550]:
+          - link [ref=e557] [cursor=pointer]:
+            - /url: https://www.myntra.com/kids?plaEnabled=false&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0
+          - link [ref=e565] [cursor=pointer]:
+            - /url: https://www.myntra.com/footwear?f=Gender%3Amen%2Cmen%20women&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e573] [cursor=pointer]:
+            - /url: https://www.myntra.com/footwear-new?f=Gender%3Amen%20women%2Cwomen&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e581] [cursor=pointer]:
+            - /url: https://www.myntra.com/men-accessories?f=Categories%3ABelts%2CWallets&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e589] [cursor=pointer]:
+            - /url: https://www.myntra.com/office-wear-men-and-women?rawQuery=office%20wear%20men%20and%20women
+          - link [ref=e597] [cursor=pointer]:
+            - /url: https://www.myntra.com/men-ethnic-wear?plaEnabled=false&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0
+        - generic [ref=e603]:
+          - link [ref=e610] [cursor=pointer]:
+            - /url: https://www.myntra.com/home-furnishing-menu?plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e618] [cursor=pointer]:
+            - /url: https://www.myntra.com/handbags-and-bags?f=Categories%3AClutches%2CHandbags%2CWallets%3A%3AGender%3Amen%20women%2Cwomen&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=e626] [cursor=pointer]:
+            - /url: https://www.myntra.com/gadgets?f=Categories%3AHeadphones%2CSpeakers&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0
+          - link [ref=e634] [cursor=pointer]:
+            - /url: https://www.myntra.com/women-jewellery?rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0
+          - link [ref=e642] [cursor=pointer]:
+            - /url: https://www.myntra.com/plus-size-all?f=Gender%3Amen%20women%2Cwomen&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&sort=new
+          - link [ref=e650] [cursor=pointer]:
+            - /url: https://www.myntra.com/plus-size-all?f=Gender%3Amen%2Cmen%20women&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&sort=new
+        - generic [ref=e656]:
+          - link [ref=e663] [cursor=pointer]:
+            - /url: https://www.myntra.com/watches?rawQuery=Watches&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e671] [cursor=pointer]:
+            - /url: https://www.myntra.com/loungewear?f=Gender%3Amen%20women%2Cwomen&plaEnabled=false&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e679] [cursor=pointer]:
+            - /url: https://www.myntra.com/work-wear-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-work-wear-men&rawQuery=Work%20Wear%20Men
+          - link [ref=e687] [cursor=pointer]:
+            - /url: https://www.myntra.com/eyewear?rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e695] [cursor=pointer]:
+            - /url: https://www.myntra.com/work-wear-women?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-work-wear-women&rawQuery=Work%20Wear%20Women
+          - link [ref=e703] [cursor=pointer]:
+            - /url: https://www.myntra.com/casual-wear-women-dress?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-casual-wear-women-dress&rawQuery=Casual%20Wear%20Women%20Dress
+        - generic [ref=e709]:
+          - link [ref=e716] [cursor=pointer]:
+            - /url: https://www.myntra.com/trolley-bags?plaEnabled=false&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e724] [cursor=pointer]:
+            - /url: https://www.myntra.com/trolley-bags?plaEnabled=false&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e732] [cursor=pointer]:
+            - /url: https://www.myntra.com/trolley-bags?plaEnabled=false&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e740] [cursor=pointer]:
+            - /url: https://www.myntra.com/flipflop?f=Gender%3Amen%20women%2Cwomen&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=e748] [cursor=pointer]:
+            - /url: https://www.myntra.com/flipflop?f=Gender%3Amen%20women%2Cwomen&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+        - link [ref=e761] [cursor=pointer]:
+          - /url: ""
+    - paragraph [ref=e765] [cursor=pointer]: UPTO ₹500 OFF
+  - contentinfo [ref=e769]:
+    - generic [ref=e770]:
+      - generic [ref=e771]:
+        - generic [ref=e772]:
+          - paragraph [ref=e773]:
+            - link "ONLINE SHOPPING" [ref=e774] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=e775] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=e776] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=e777] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=e778] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=e779] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=e780] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=e781] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=e782] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=e783]: USEFUL LINKS
+          - link "Blog" [ref=e784] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=e785] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=e786] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=e787] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=e788] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=e789] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=e790] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=e791]:
+          - paragraph [ref=e792]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=e793] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=e794] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=e795] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=e796] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=e797] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=e798] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=e799] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Returns" [ref=e800] [cursor=pointer]:
+            - /url: /faqs#returns
+          - link "Privacy policy" [ref=e801] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=e802] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=e803] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=e804]:
+          - paragraph [ref=e805]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=e806]: KEEP IN TOUCH
+          - link [ref=e807] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=e809]:
+          - generic [ref=e813]:
+            - strong [ref=e814]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=e818]:
+            - strong [ref=e819]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=e821]:
+        - separator [ref=e822]
+        - generic [ref=e823]: POPULAR SEARCHES
+        - generic [ref=e824]:
+          - link "Makeup |" [ref=e825] [cursor=pointer]:
+            - /url: /makeup
+          - link "Dresses For Girls |" [ref=e826] [cursor=pointer]:
+            - /url: /girls-dresses
+          - link "T-Shirts |" [ref=e827] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Sandals |" [ref=e828] [cursor=pointer]:
+            - /url: /sandals
+          - link "Headphones |" [ref=e829] [cursor=pointer]:
+            - /url: /headphones
+          - link "Babydolls |" [ref=e830] [cursor=pointer]:
+            - /url: /babydolls
+          - link "Blazers For Men |" [ref=e831] [cursor=pointer]:
+            - /url: /men-blazers
+          - link "Handbags |" [ref=e832] [cursor=pointer]:
+            - /url: /handbags
+          - link "Ladies Watches |" [ref=e833] [cursor=pointer]:
+            - /url: /women-watches
+          - link "Bags |" [ref=e834] [cursor=pointer]:
+            - /url: /bags
+          - link "Sport Shoes |" [ref=e835] [cursor=pointer]:
+            - /url: /sports-shoes
+          - link "Reebok Shoes |" [ref=e836] [cursor=pointer]:
+            - /url: /reebok-shoes
+          - link "Puma Shoes |" [ref=e837] [cursor=pointer]:
+            - /url: /puma-shoes
+          - link "Boxers |" [ref=e838] [cursor=pointer]:
+            - /url: /men-boxers
+          - link "Wallets |" [ref=e839] [cursor=pointer]:
+            - /url: /wallets
+          - link "Tops |" [ref=e840] [cursor=pointer]:
+            - /url: /women-shirts-tops-tees
+          - link "Earrings |" [ref=e841] [cursor=pointer]:
+            - /url: /earrings
+          - link "Fastrack Watches |" [ref=e842] [cursor=pointer]:
+            - /url: /fastrack-watches
+          - link "Kurtis |" [ref=e843] [cursor=pointer]:
+            - /url: /women-kurtas-kurtis-suits
+          - link "Nike |" [ref=e844] [cursor=pointer]:
+            - /url: /nike
+          - link "Smart Watches |" [ref=e845] [cursor=pointer]:
+            - /url: /smart-watches
+          - link "Titan Watches |" [ref=e846] [cursor=pointer]:
+            - /url: /titan-watches
+          - link "Designer Blouse |" [ref=e847] [cursor=pointer]:
+            - /url: /saree-blouse
+          - link "Gowns |" [ref=e848] [cursor=pointer]:
+            - /url: /gown
+          - link "Rings |" [ref=e849] [cursor=pointer]:
+            - /url: /rings
+          - link "Cricket Shoes |" [ref=e850] [cursor=pointer]:
+            - /url: /cricket-shoes
+          - link "Forever 21 |" [ref=e851] [cursor=pointer]:
+            - /url: /forever-21
+          - link "Eye Makeup |" [ref=e852] [cursor=pointer]:
+            - /url: /eye-makeup
+          - link "Photo Frames |" [ref=e853] [cursor=pointer]:
+            - /url: /photo-frames
+          - link "Punjabi Suits |" [ref=e854] [cursor=pointer]:
+            - /url: /punjabi-suits
+          - link "Bikini |" [ref=e855] [cursor=pointer]:
+            - /url: /bikini
+          - link "Myntra Fashion Show |" [ref=e856] [cursor=pointer]:
+            - /url: /shop/myntra-fashion-superstar
+          - link "Lipstick |" [ref=e857] [cursor=pointer]:
+            - /url: /lipstick
+          - link "Saree |" [ref=e858] [cursor=pointer]:
+            - /url: /saree
+          - link "Watches |" [ref=e859] [cursor=pointer]:
+            - /url: /watches
+          - link "Dresses |" [ref=e860] [cursor=pointer]:
+            - /url: /dresses
+          - link "Lehenga |" [ref=e861] [cursor=pointer]:
+            - /url: /lehengas
+          - link "Nike Shoes |" [ref=e862] [cursor=pointer]:
+            - /url: /nike-shoes
+          - link "Goggles |" [ref=e863] [cursor=pointer]:
+            - /url: /goggles
+          - link "Bras |" [ref=e864] [cursor=pointer]:
+            - /url: /bra
+          - link "Suit |" [ref=e865] [cursor=pointer]:
+            - /url: /men-suits
+          - link "Chinos |" [ref=e866] [cursor=pointer]:
+            - /url: /chinos
+          - link "Shoes |" [ref=e867] [cursor=pointer]:
+            - /url: /shoes
+          - link "Adidas Shoes |" [ref=e868] [cursor=pointer]:
+            - /url: /adidas-shoes
+          - link "Woodland Shoes |" [ref=e869] [cursor=pointer]:
+            - /url: /woodland-shoes
+          - link "Jewellery |" [ref=e870] [cursor=pointer]:
+            - /url: /jewellery
+          - link "Designers Sarees" [ref=e871] [cursor=pointer]:
+            - /url: /designer-saree
+      - generic [ref=e872]:
+        - generic [ref=e873]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=e874] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=e875]: © 2025 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=e877] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
+      - generic [ref=e878]:
+        - paragraph [ref=e879]: Registered Office Address
+        - generic [ref=e880]:
+          - generic [ref=e881]:
+            - text: Buildings Alyssa,
+            - text: Begonia and Clover situated in Embassy Tech Village,
+            - text: Outer Ring Road,
+            - text: Devarabeesanahalli Village,
+            - text: Varthur Hobli,
+            - text: Bengaluru – 560103, India
+          - generic [ref=e882]:
+            - paragraph [ref=e883]: "CIN: U72300KA2007PTC041799"
+            - paragraph [ref=e884]:
+              - text: "Telephone:"
+              - link "+91-80-61561999" [ref=e885] [cursor=pointer]:
+                - /url: tel:+918061561999
+      - generic [ref=e886]:
+        - heading "ONLINE SHOPPING MADE EASY AT MYNTRA" [level=1] [ref=e887]:
+          - strong [ref=e888]: ONLINE SHOPPING MADE EASY AT MYNTRA
+        - paragraph [ref=e889]:
+          - text: If you would like to experience the best of online shopping for men, women and kids in India, you are at the right place. Myntra is the ultimate destination for fashion and lifestyle, being host to a wide array of merchandise including
+          - link "clothing" [ref=e890] [cursor=pointer]:
+            - /url: /clothing
+          - text: ", footwear, accessories, jewellery, personal care products and more. It is time to redefine your style statement with our treasure-trove of trendy items. Our online store brings you the latest in designer products straight out of fashion houses. You can shop online at Myntra from the comfort of your home and get your favourites delivered right to your doorstep."
+        - heading "BEST ONLINE SHOPPING SITE IN INDIA FOR FASHION" [level=3] [ref=e891]:
+          - strong [ref=e892]: BEST ONLINE SHOPPING SITE IN INDIA FOR FASHION
+        - paragraph [ref=e893]: Be it clothing, footwear or accessories, Myntra offers you the ideal combination of fashion and functionality for men, women and kids. You will realise that the sky is the limit when it comes to the types of outfits that you can purchase for different occasions.
+        - list [ref=e894]:
+          - listitem [ref=e895]:
+            - strong [ref=e896]: Smart men’s clothing
+            - text: "- At Myntra you will find myriad options in smart formal shirts and trousers, cool T-shirts and jeans, or kurta and pyjama combinations for men. Wear your attitude with printed T-shirts. Create the back-to-campus vibe with varsity T-shirts and distressed jeans. Be it gingham, buffalo, or window-pane style, checked shirts are unbeatably smart. Team them up with chinos, cuffed jeans or cropped trousers for a smart casual look. Opt for a stylish layered look with biker jackets. Head out in cloudy weather with courage in water-resistant jackets. Browse through our innerwear section to find supportive garments which would keep you confident in any outfit."
+          - listitem [ref=e897]:
+            - strong [ref=e898]: Trendy women’s clothing
+            - text: "-"
+            - link "Online shopping for women" [ref=e899] [cursor=pointer]:
+              - /url: /shop/women
+            - text: at Myntra is a mood-elevating experience. Look hip and stay comfortable with chinos and printed shorts this summer. Look hot on your date dressed in a little black dress, or opt for red dresses for a sassy vibe. Striped dresses and T-shirts represent the classic spirit of nautical fashion. Choose your favourites from among Bardot, off-shoulder, shirt-style, blouson, embroidered and peplum tops, to name a few. Team them up with skinny-fit jeans, skirts or palazzos. Kurtis and jeans make the perfect fusion-wear combination for the cool urbanite. Our grand
+            - link "sarees" [ref=e900] [cursor=pointer]:
+              - /url: /saree
+            - text: and lehenga-choli selections are perfect to make an impression at big social events such as weddings. Our salwar-kameez sets, kurtas and Patiala suits make comfortable options for regular wear.
+          - listitem [ref=e901]:
+            - strong [ref=e902]: Fashionable footwear
+            - text: "- While clothes maketh the man, the type of footwear you wear reflects your personality. We bring you an exhaustive lineup of options in casual shoes for men, such as sneakers and loafers. Make a power statement at work dressed in brogues and oxfords. Practice for your marathon with running shoes for men and women. Choose shoes for individual games such as tennis, football, basketball, and the like. Or step into the casual style and comfort offered by sandals, sliders, and flip-flops. Explore our lineup of fashionable footwear for ladies, including pumps, heeled boots, wedge-heels, and pencil-heels. Or enjoy the best of comfort and style with embellished and metallic flats."
+          - listitem [ref=e903]:
+            - strong [ref=e904]: Stylish accessories
+            - text: "- Myntra is one of the best online shopping sites for classy accessories that perfectly complement your outfits. You can select smart analogue or digital watches and match them up with belts and ties. Pick up spacious bags, backpacks, and wallets to store your essentials in style. Whether you prefer minimal jewellery or grand and sparkling pieces, our online jewellery collection offers you many impressive options."
+          - listitem [ref=e905]:
+            - strong [ref=e906]: Fun and frolic
+            - text: "- Online shopping for kids at Myntra is a complete joy. Your little princess is going to love the wide variety of pretty dresses, ballerina shoes, headbands and clips. Delight your son by picking up sports shoes, superhero T-shirts, football jerseys and much more from our online store. Check out our lineup of toys with which you can create memories to cherish."
+          - listitem [ref=e907]:
+            - strong [ref=e908]: Beauty begins here
+            - text: "- You can also refresh, rejuvenate and reveal beautiful skin with personal care, beauty and grooming products from Myntra. Our soaps, shower gels, skin care creams, lotions and other ayurvedic products are specially formulated to reduce the effect of aging and offer the ideal cleansing experience. Keep your scalp clean and your hair uber-stylish with shampoos and hair care products. Choose makeup to enhance your natural beauty."
+        - paragraph [ref=e909]:
+          - text: Myntra is one of the best online shopping sites in India which could help transform your living spaces completely. Add colour and personality to your bedrooms with bed linen and curtains. Use smart tableware to impress your guest. Wall decor, clocks,
+          - link "photo frames" [ref=e910] [cursor=pointer]:
+            - /url: /photo-frames
+          - text: and artificial plants are sure to breathe life into any corner of your home.
+        - heading "AFFORDABLE FASHION AT YOUR FINGERTIPS" [level=3] [ref=e911]:
+          - strong [ref=e912]: AFFORDABLE FASHION AT YOUR FINGERTIPS
+        - paragraph [ref=e913]: Myntra is one of the unique online shopping sites in India where fashion is accessible to all. Check out our new arrivals to view the latest designer clothing, footwear and accessories in the market. You can get your hands on the trendiest style every season in western wear. You can also avail the best of ethnic fashion during all Indian festive occasions. You are sure to be impressed with our seasonal discounts on footwear, trousers, shirts, backpacks and more. The end-of-season sale is the ultimate experience when fashion gets unbelievably affordable.
+        - heading "MYNTRA INSIDER" [level=3] [ref=e914]:
+          - strong [ref=e915]: MYNTRA INSIDER
+        - paragraph [ref=e916]:
+          - text: Every online shopping experience is precious. Hence, a cashless reward-based customer loyalty program called
+          - link "Myntra Insider" [ref=e917] [cursor=pointer]:
+            - /url: /myntrainsider
+          - text: was introduced to enhance your online experience. The program is applicable to every registered customer and measures rewards in the form of Insider Points.
+        - paragraph [ref=e918]: There are four levels to achieve in the program, as the Insider Points accumulate. They are - Insider, Select, Elite or Icon. Apart from offering discounts on Myntra and partner platform coupons, each tier comes with its own special perks.
+        - paragraph [ref=e919]:
+          - strong [ref=e920]: Insider
+        - list [ref=e921]:
+          - listitem [ref=e922]: Opportunity to master any domain in fashion with tips from celebrity stylists at Myntra Masterclass sessions.
+          - listitem [ref=e923]: Curated collections from celeb stylists.
+        - paragraph [ref=e924]:
+          - strong [ref=e925]: Elite
+        - list [ref=e926]:
+          - listitem [ref=e927]: VIP access to special sale events such as the End of Reason Sale (EORS) and product launches.
+          - listitem [ref=e928]: Exclusive early access to Limited Edition products
+        - paragraph [ref=e929]:
+          - strong [ref=e930]: Icon
+        - list [ref=e931]:
+          - listitem [ref=e932]: Chance to get on guest lists for special events.
+        - heading "Myntra Studio - The Personalised Fashion Feed You Wouldn’t Want To Miss Out On" [level=3] [ref=e933]:
+          - strong [ref=e934]: Myntra Studio - The Personalised Fashion Feed You Wouldn’t Want To Miss Out On
+        - paragraph [ref=e935]: The world wide web is evolving at a relentless pace, and with an accelerated growth each passing year, there is bound to be an overwhelming surge of online content. It was for this very reason that personalisation of search feeds was proposed as a solution to combat the overload of irrelevant information.
+        - paragraph [ref=e936]: Several social media platforms such as Facebook and Instagram along with various online shopping websites have chosen to help filter content, increasing user engagement, retention and customer loyalty.
+        - paragraph [ref=e937]:
+          - text: Myntra is one such online shopping website that joins the list of platforms that help curate a personalised fashion feed. Named the
+          - link "Myntra Studio" [ref=e938] [cursor=pointer]:
+            - /url: /studio/home
+          - text: ", this personalised search feed brings you the latest men and women’s fashion trends, celebrity styles, branded content and daily updates from your favourite fashion labels."
+        - paragraph [ref=e939]: If you are wondering how impactful Myntra Studio can be, we are listing out five perks of having a rich, meaningful, and personalised fashion feed in your life.
+        - list [ref=e940]:
+          - listitem [ref=e941]:
+            - strong [ref=e942]: Keep Up With What Your Favourite Fashion Icons Are Upto
+          - paragraph [ref=e943]: "The #OOTD, AKA outfit of the day hashtag trend has been a rage among fashion bloggers and stylists. The whole concept of building an outfit from scratch and showcasing it to a huge community of enthusiasts using the hashtag has helped individuals with understanding trends and making suitable for daily wear."
+          - paragraph [ref=e944]: Imagine if you could keep up with every piece of clothing and accessory worn by the fashion icons you look upto. From Sonam Kapoor to Hailey Baldwin Bieber, Myntra Studio has a ‘Stories’ feature to help track celebrity fashion trends, exploring details such as their outfit of the day. This way, you would not ever miss out on the latest celebrity fashion trends, from all around the world.
+          - listitem [ref=e945]:
+            - strong [ref=e946]: Quick Fashion Tip And Tricks
+          - paragraph [ref=e947]: Whether it is draping a saree into a dhoti style, wearing the right lingerie under certain dresses or discovering multiple uses out of heavy ethnic wear, Myntra Studio will help you acquire some unique and useful fashion hacks. Each hack is designed with the intention to help you get the best wear out of everything in your wardrobe.
+          - listitem [ref=e948]:
+            - strong [ref=e949]: Updates on What Is Trending and New Product Launches
+          - paragraph [ref=e950]: Since fast fashion seems to be extremely hard to keep up with these days, a quick update on what is trending in accessories, clothing and footwear would certainly be of great help. Myntra Studio helps you stay connected to the most beloved and sought after brands such as Puma, Coverstory, The Label Life and so many more.
+          - paragraph [ref=e951]: Your feed keeps you updated with stories of what the brands are creating including clothing, footwear and jewellery, along with their new seasonal collections.
+          - listitem [ref=e952]:
+            - strong [ref=e953]: Explicit Step-By-Step Beauty Routines From Experts
+          - paragraph [ref=e954]: Just like fashion, the beauty community keeps on growing, and with brands such as Huda Beauty, MAC and the latest Kay Beauty by Katrina Kaif, are constantly coming up with mind-blowing products. Whether it is creating a no-makeup look, different winged eyeliners, do-it-yourself facial masks and other personal care beauty routines, Myntra Studio is here for you.
+          - listitem [ref=e955]:
+            - strong [ref=e956]: Celebrity Confessions And A Look Into Their Lives
+          - paragraph [ref=e957]: A bonus feature that Myntra Studio has in store for you is celebrity confessions and a peek into their lives. So, Myntra helps you stay connected to your most beloved celebrities in a matter of clicks.
+          - paragraph [ref=e958]: If you are very particular when it comes to the content you wish to view and engage with on social media, the ability to intricately filter content helps achieve that. Applying the same formula for hardcore fashion lovers and shoppers, Myntra Studio brings you a daily fashion fix incorporating everything that you love, all at one place. Sign up on Myntra today and start organising your fashion feed, just the way you want to.
+        - heading "MYNTRA APP" [level=3] [ref=e959]:
+          - strong [ref=e960]: MYNTRA APP
+        - paragraph [ref=e961]:
+          - text: Myntra, India’s no. 1 online fashion destination justifies its fashion relevance by bringing something new and chic to the table on the daily. Fashion trends seem to change at lightning speed, yet the Myntra shopping app has managed to keep up without any hiccups. In addition, Myntra has vowed to serve customers to the best of its ability by introducing its first-ever loyalty program, The Myntra Insider. Gain access to priority delivery, early sales, lucrative deals and other special perks on all your shopping with the Myntra app. Download the Myntra app on your
+          - link "Android" [ref=e962] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+          - text: or
+          - link "IOS" [ref=e963] [cursor=pointer]:
+            - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - text: device today and experience shopping like never before!
+        - heading "HISTORY OF MYNTRA" [level=3] [ref=e964]:
+          - strong [ref=e965]: HISTORY OF MYNTRA
+        - paragraph [ref=e966]:
+          - text: Becoming India’s no. 1 fashion destination is not an easy feat. Sincere efforts, digital enhancements and a team of dedicated personnel with an equally loyal customer base have made Myntra the online platform that it is today. The original B2B venture for personalized
+          - link "gifts" [ref=e967] [cursor=pointer]:
+            - /url: /gifts
+          - text: was conceived in 2007 but transitioned into a full-fledged ecommerce giant within a span of just a few years. By 2012, Myntra had introduced 350 Indian and international brands to its platform, and this has only grown in number each passing year. Today Myntra sits on top of the online fashion game with an astounding social media following, a loyalty program dedicated to its customers, and tempting, hard-to-say-no-to deals.
+        - paragraph [ref=e968]: The Myntra shopping app came into existence in the year 2015 to further encourage customers’ shopping sprees. Download the app on your Android or IOS device this very minute to experience fashion like never before
+        - heading "SHOP ONLINE AT MYNTRA WITH COMPLETE CONVENIENCE" [level=3] [ref=e969]:
+          - strong [ref=e970]: SHOP ONLINE AT MYNTRA WITH COMPLETE CONVENIENCE
+        - paragraph [ref=e971]: Another reason why Myntra is the best of all online stores is the complete convenience that it offers. You can view your favourite brands with price options for different products in one place. A user-friendly interface will guide you through your selection process. Comprehensive size charts, product information and high-resolution images help you make the best buying decisions. You also have the freedom to choose your payment options, be it card or cash-on-delivery. The 14-day returns policy gives you more power as a buyer. Additionally, the try-and-buy option for select products takes customer-friendliness to the next level.
+        - paragraph [ref=e972]: Enjoy the hassle-free experience as you shop comfortably from your home or your workplace. You can also shop for your friends, family and loved-ones and avail our gift services for special occasions.
+  - generic [ref=e973]:
+    - img [ref=e976] [cursor=pointer]
+    - generic [ref=e978] [cursor=pointer]:
+      - generic [ref=e979] [cursor=pointer]:
+        - img "Icon" [ref=e980] [cursor=pointer]
+        - img [ref=e982] [cursor=pointer]
+      - generic [ref=e984] [cursor=pointer]: "Heads up: Deals just Reloaded 🤑"
+```

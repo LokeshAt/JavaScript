@@ -1,0 +1,138 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "main navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - link "letcode" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "letcode" [ref=e7] [cursor=pointer]
+        - generic [ref=e8]:
+          - generic [ref=e9]:
+            - link "Work-Space" [ref=e10] [cursor=pointer]:
+              - /url: /test
+            - generic [ref=e12] [cursor=pointer]: Products
+            - generic [ref=e14] [cursor=pointer]: Grooming
+            - link "Courses" [ref=e15] [cursor=pointer]:
+              - /url: /courses
+            - link "Contact" [ref=e16] [cursor=pointer]:
+              - /url: /contact
+          - button "" [ref=e20] [cursor=pointer]:
+            - generic [ref=e22] [cursor=pointer]: 
+    - generic [ref=e23]:
+      - heading "Alert" [level=1] [ref=e26]
+      - generic [ref=e29]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: Accept the Alert
+            - button "Simple Alert" [ref=e36] [cursor=pointer]
+          - generic [ref=e37]:
+            - generic [ref=e38]: Dismiss the Alert & print the alert text
+            - button "Confirm Alert" [ref=e40] [cursor=pointer]
+          - generic [ref=e41]:
+            - generic [ref=e42]: Type your name & accept
+            - button "Prompt Alert" [ref=e44] [cursor=pointer]
+          - generic [ref=e45]:
+            - generic [ref=e46]: Sweet alert
+            - button "Modern Alert" [active] [ref=e48] [cursor=pointer]
+          - generic [ref=e49]:
+            - paragraph [ref=e54]: Modern Alert - Some people address me as sweet alert as well
+            - button "close" [ref=e55] [cursor=pointer]
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - paragraph [ref=e60]: Insight
+            - generic [ref=e63] [cursor=pointer]: 
+          - generic [ref=e65]:
+            - generic [ref=e66]: On completion of this exercise, you can learn the following concepts.
+            - list [ref=e67]:
+              - listitem [ref=e68]: switchTo()
+              - listitem [ref=e69]: accept()
+              - listitem [ref=e70]: dismiss()
+              - listitem [ref=e71]: getText()
+              - listitem [ref=e72]: sendKeys()
+              - listitem [ref=e73]: Sweet Alert
+          - iframe [ref=e77]:
+            - generic [ref=f1e2]:
+              - link:
+                - /url: /channel/UCNcnqL0P17hISKlOxTjkJ0g
+                - img [ref=f1e6] [cursor=pointer]
+              - link "LetCode with Koushik" [ref=f1e7] [cursor=pointer]:
+                - /url: /channel/UCNcnqL0P17hISKlOxTjkJ0g
+              - generic [ref=f1e8]:
+                - button "YouTube" [ref=f1e9] [cursor=pointer]
+                - button "41K" [ref=f1e12]
+          - button "Watch tutorial" [ref=e79] [cursor=pointer]
+        - generic [ref=e80]:
+          - generic:
+            - generic:
+              - generic:
+                - insertion
+      - generic [ref=e82]:
+        - generic:
+          - generic:
+            - generic:
+              - insertion
+    - generic [ref=e83]:
+      - insertion [ref=e85]:
+        - generic [ref=e87]:
+          - generic "These are topics related to the article that might interest you" [ref=e88]: Discover more
+          - link "Test automation" [ref=e89] [cursor=pointer]:
+            - img [ref=e91] [cursor=pointer]
+            - generic [ref=e93] [cursor=pointer]: Test automation
+          - link "Test Automation" [ref=e94] [cursor=pointer]:
+            - img [ref=e96] [cursor=pointer]
+            - generic [ref=e98] [cursor=pointer]: Test Automation
+          - link "Software testing interview prep" [ref=e99] [cursor=pointer]:
+            - img [ref=e101] [cursor=pointer]
+            - generic [ref=e103] [cursor=pointer]: Software testing interview prep
+          - link "software" [ref=e104] [cursor=pointer]:
+            - img [ref=e106] [cursor=pointer]
+            - generic [ref=e108] [cursor=pointer]: software
+          - link "Cypress automation course" [ref=e109] [cursor=pointer]:
+            - img [ref=e111] [cursor=pointer]
+            - generic [ref=e113] [cursor=pointer]: Cypress automation course
+          - link "LetXPath tool subscription" [ref=e114] [cursor=pointer]:
+            - img [ref=e116] [cursor=pointer]
+            - generic [ref=e118] [cursor=pointer]: LetXPath tool subscription
+          - link "LetXPath extension" [ref=e119] [cursor=pointer]:
+            - img [ref=e121] [cursor=pointer]
+            - generic [ref=e123] [cursor=pointer]: LetXPath extension
+          - link "Test automation learning" [ref=e124] [cursor=pointer]:
+            - img [ref=e126] [cursor=pointer]
+            - generic [ref=e128] [cursor=pointer]: Test automation learning
+          - link "Ortoni Report tool subscription" [ref=e129] [cursor=pointer]:
+            - img [ref=e131] [cursor=pointer]
+            - generic [ref=e133] [cursor=pointer]: Ortoni Report tool subscription
+          - link "Playwright quiz subscription" [ref=e134] [cursor=pointer]:
+            - img [ref=e136] [cursor=pointer]
+            - generic [ref=e138] [cursor=pointer]: Playwright quiz subscription
+      - contentinfo [ref=e139]:
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - paragraph [ref=e143]: LetCode by Koushik Chatterjee
+            - paragraph [ref=e144]: Empowering Test Automation Engineers through learning
+          - paragraph [ref=e146]:
+            - text: © 2025 LetCode | Created by
+            - link "Koushik Chatterjee" [ref=e147] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/ortoni/
+            - text: "&"
+            - link "Bollineni Lakshmi Yaswanth" [ref=e148] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/bollineni-lakshmi-yaswanth-14472a199
+  - iframe [ref=e149]:
+    
+  - insertion [ref=e150]:
+    - iframe [ref=e153]:
+      - generic [active] [ref=f3e1]:
+        - link "Source Your BOM in Seconds Open" [ref=f3e6] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/aclk?nis=4&sa=l&ai=CjtpkgxAkaeP2BrurmsMPnf6h2Q2gxL76ggHS7Y6djxSZuNjAkkYQASDTkZYiYOWS6IPYDqABn-WpsgPIAQmoAwHIA8sEqgTfAU_QR9rIwPfJgWCk8byyzNcq4i87JVYNFMQ6ggvO6e70tsE4tz49DTvE8xo9TaHFc-VV218gEaC2SqL6nMvhZhTs1FHTnFsRwj2y1ZO-bQ4ESRo7le-AkF9qUunQ5CBWJ2Zg1CdvMonTtd7zR5SVY1v8MNEGCUhk9Hd9i2Xss5llBIETDPBFI8Erl_WmifhlQ6G4XJoD8bTQncQwyNjLvlHxpUqAGawZf2Ucs6P6NpbJqeUFiVhJcGFjJD94n49Z6JzUhzAHX749izd_7FOkIkadTPiKbma5Pd0dxKqIYZ3ABPeTnvuRBYgFjYntuFOgBi6AB__dx_wEqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAfKqbECqAfrpbECqAfqsbECqAeZtbECqAe-t7ECqAf4wrECqAf7wrEC2AcA0ggvCIBhEAEYnwEyCIqCgICAgIAIOg2AQIDAgICAgKiAAqgDSL39wTpY95vS56iKkQOxCS1-W6QrjZ3CgAoBmAsByAsBgAwBogwDkAEB2gwRCgsQ8PWa2qu2ssWFARICAQOqDQJJTsgNAeoNEwi49OfnqIqRAxW7lWYCHR1_KNvwDQKIDgm4E-QD2BMNiBQD0BUBmBYByhYCCgD4FgGAFwGyFwIYAboXAjgBshgJEgK-UBguIgEA0BgB6BgBwhkCCAE&ae=1&ase=2&gclid=EAIaIQobChMIo8TS56iKkQMVu5VmAh0dfyjbEAEYASAAEgKohPD_BwE&num=1&cid=CAQSvgEAwksa0aHj5T30sklyURHg_VN_-WA1QBGj7G3YOtPhzsX629744f9Dac_mlG6yw__5qpOzoorGvsQ4H_5hXMOQ6W5nOKh2vJBJyv317JDIjw-UZ0A6jBRDj_r_PZD2sR88Ice_Bo5uWr5ovKeenrNiPGETazpszSc-BOL4TlxVrkaoJdPkLxLxLa4dViIKtRcsgcfRqDF1T66vEf0TnUFRmuexkTtchqcI5ij34v57WvpjVaqqFkf12G-OwjzcGAE&sig=AOD64_2s1V9v67bKZ3hgQMXk_TwZVw0ezg&client=ca-pub-6251538267574677&rf=1&nb=2&adurl=https://octopart.com/bom-tool%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3Dg_cpc_apac-in_display_bomv2_english_en_usd_bom-sqr%26gad_source%3D5%26gad_campaignid%3D22399370381%26gclid%3DEAIaIQobChMIo8TS56iKkQMVu5VmAh0dfyjbEAEYASAAEgKohPD_BwE
+          - generic [ref=f3e7] [cursor=pointer]:
+            - img [ref=f3e8] [cursor=pointer]
+            - img [ref=f3e10] [cursor=pointer]
+            - generic [ref=f3e13] [cursor=pointer]: Source Your BOM in Seconds
+            - generic [ref=f3e19] [cursor=pointer]: Open
+        - img [ref=f3e24] [cursor=pointer]
+        - button [ref=f3e26] [cursor=pointer]:
+          - img [ref=f3e27] [cursor=pointer]
+        - iframe
+```
